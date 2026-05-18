@@ -1,0 +1,1201 @@
+id,name,email,phone,city,country,amount,category
+1,Chris Davis,user1@example.com,+1-811-443-2053,Los Angeles,France,989.8,Food
+2,John Rodriguez,user2@example.com,+1-655-431-3646,Los Angeles,Canada,343.63,Electronics
+3,John Johnson,user3@example.com,+1-719-728-8014,Phoenix,France,643.07,Electronics
+4,Anna Rodriguez,user4@example.com,+1-472-607-6240,New York,Mexico,812.39,Travel
+5,Sarah Johnson,user5@example.com,+1-244-692-7181,San Diego,Japan,799.92,Books
+6,Anna Jones,user6@example.com,+1-858-238-4271,New York,Canada,853.06,Sports
+7,Anna Rodriguez,user7@example.com,+1-249-105-4919,San Diego,France,509.83,Books
+8,Anna Brown,user8@example.com,+1-619-681-4464,Phoenix,USA,294.29,Books
+9,Alex Davis,user9@example.com,+1-611-902-4552,Houston,UK,777.99,Sports
+10,Anna Jones,user10@example.com,+1-289-555-4225,Chicago,Canada,170.31,Travel
+11,Anna Garcia,user11@example.com,+1-342-952-6544,San Jose,USA,180.52,Electronics
+12,Chris Brown,user12@example.com,+1-408-901-1262,San Jose,Germany,275.18,Sports
+13,Emma Williams,user13@example.com,+1-892-942-2047,New York,Canada,878.96,Food
+14,Alex Miller,user14@example.com,+1-202-671-8441,Chicago,France,477.22,Sports
+15,Anna Rodriguez,user15@example.com,+1-251-158-3137,San Antonio,Brazil,198.91,Health
+16,Chris Martinez,user16@example.com,+1-260-636-5234,Phoenix,Japan,288.89,Electronics
+17,John Jones,user17@example.com,+1-949-212-6354,Philadelphia,UK,778.54,Clothing
+18,Sarah Rodriguez,user18@example.com,+1-716-250-6760,Phoenix,Japan,686.07,Health
+19,John Johnson,user19@example.com,+1-409-783-8595,Houston,Japan,882.74,Clothing
+20,Anna Williams,user20@example.com,+1-491-787-2006,San Diego,USA,236.56,Clothing
+21,John Miller,user21@example.com,+1-424-632-6254,New York,Brazil,197.44,Electronics
+22,Alex Martinez,user22@example.com,+1-937-127-7883,Phoenix,Canada,221.95,Health
+23,David Davis,user23@example.com,+1-173-308-6235,Los Angeles,Japan,157.19,Health
+24,Emma Williams,user24@example.com,+1-940-652-9123,San Antonio,France,408.44,Health
+25,Chris Rodriguez,user25@example.com,+1-625-585-6070,Los Angeles,Brazil,749.76,Travel
+26,Chris Rodriguez,user26@example.com,+1-763-523-9396,Houston,USA,620.27,Travel
+27,Sarah Rodriguez,user27@example.com,+1-613-844-9678,Houston,UK,507.47,Clothing
+28,Mike Garcia,user28@example.com,+1-695-615-7937,Chicago,Brazil,60.76,Food
+29,Jane Garcia,user29@example.com,+1-738-854-6176,Philadelphia,Australia,686.06,Sports
+30,Mike Jones,user30@example.com,+1-818-719-8562,San Jose,Australia,700.59,Sports
+31,Mike Rodriguez,user31@example.com,+1-929-565-6162,San Diego,Japan,287.73,Food
+32,Lisa Martinez,user32@example.com,+1-923-920-2631,Dallas,USA,815.4,Health
+33,Mike Brown,user33@example.com,+1-427-123-2491,Chicago,USA,209.96,Clothing
+34,Anna Rodriguez,user34@example.com,+1-516-801-7857,Chicago,Mexico,379.02,Electronics
+35,Alex Davis,user35@example.com,+1-802-667-4217,Houston,Canada,89.67,Travel
+36,Emma Miller,user36@example.com,+1-326-859-5361,Philadelphia,Australia,927.21,Sports
+37,Chris Rodriguez,user37@example.com,+1-720-666-7640,San Diego,Australia,853.0,Electronics
+38,Jane Brown,user38@example.com,+1-362-604-8775,San Diego,Australia,821.93,Clothing
+39,Anna Williams,user39@example.com,+1-681-417-3638,Philadelphia,UK,656.09,Sports
+40,Anna Martinez,user40@example.com,+1-821-980-9462,San Jose,Germany,269.76,Electronics
+41,Lisa Davis,user41@example.com,+1-518-511-3895,Dallas,USA,435.6,Health
+42,Jane Johnson,user42@example.com,+1-491-277-7931,New York,Japan,758.28,Health
+43,John Johnson,user43@example.com,+1-411-762-4801,San Jose,France,270.09,Electronics
+44,Lisa Garcia,user44@example.com,+1-705-273-5026,San Jose,Brazil,130.17,Health
+45,Mike Miller,user45@example.com,+1-889-716-7250,San Antonio,Mexico,428.34,Food
+46,Emma Garcia,user46@example.com,+1-222-717-3385,Chicago,Mexico,306.0,Health
+47,Mike Brown,user47@example.com,+1-979-597-9502,New York,Brazil,855.71,Electronics
+48,Emma Jones,user48@example.com,+1-144-542-4249,San Antonio,France,331.37,Books
+49,David Garcia,user49@example.com,+1-188-437-6224,Houston,USA,25.75,Health
+50,Sarah Rodriguez,user50@example.com,+1-283-369-2900,San Diego,Mexico,627.71,Sports
+51,Sarah Brown,user51@example.com,+1-743-523-1501,Los Angeles,Germany,690.68,Electronics
+52,Alex Garcia,user52@example.com,+1-783-823-1304,Phoenix,Japan,204.58,Electronics
+53,Jane Jones,user53@example.com,+1-812-377-9445,Phoenix,India,283.62,Books
+54,Emma Miller,user54@example.com,+1-331-281-6191,New York,France,644.52,Sports
+55,Lisa Rodriguez,user55@example.com,+1-259-926-3351,Philadelphia,USA,201.03,Health
+56,Jane Miller,user56@example.com,+1-725-744-7825,San Diego,France,759.9,Books
+57,David Jones,user57@example.com,+1-715-514-9505,Los Angeles,Germany,526.12,Sports
+58,Lisa Garcia,user58@example.com,+1-835-211-2321,San Antonio,Japan,869.71,Sports
+59,Lisa Brown,user59@example.com,+1-128-470-9473,San Jose,Japan,558.59,Health
+60,Anna Johnson,user60@example.com,+1-575-539-6000,Dallas,Mexico,430.44,Food
+61,Emma Johnson,user61@example.com,+1-549-137-3885,San Diego,Germany,986.49,Books
+62,David Johnson,user62@example.com,+1-987-837-8818,San Jose,Brazil,764.74,Food
+63,Mike Davis,user63@example.com,+1-389-898-1286,Chicago,India,769.89,Clothing
+64,John Martinez,user64@example.com,+1-392-383-5587,San Antonio,UK,41.11,Health
+65,Chris Brown,user65@example.com,+1-889-632-5038,New York,UK,662.14,Electronics
+66,David Miller,user66@example.com,+1-774-462-4819,Los Angeles,France,204.6,Books
+67,Mike Davis,user67@example.com,+1-578-604-5490,San Antonio,France,30.98,Travel
+68,Alex Davis,user68@example.com,+1-607-406-9821,Chicago,Mexico,13.79,Books
+69,Mike Martinez,user69@example.com,+1-259-398-6989,Los Angeles,Japan,121.08,Sports
+70,John Martinez,user70@example.com,+1-378-612-6342,Houston,France,334.3,Food
+71,Mike Miller,user71@example.com,+1-260-963-4072,Dallas,Japan,629.1,Sports
+72,Jane Miller,user72@example.com,+1-238-748-1149,San Diego,India,644.75,Travel
+73,Anna Smith,user73@example.com,+1-670-556-4382,New York,Germany,586.1,Food
+74,John Smith,user74@example.com,+1-497-168-2851,Philadelphia,France,895.72,Health
+75,Jane Garcia,user75@example.com,+1-796-656-9734,Chicago,India,764.36,Food
+76,Emma Miller,user76@example.com,+1-789-221-7802,New York,Germany,513.5,Books
+77,Mike Miller,user77@example.com,+1-729-780-6145,Chicago,France,223.62,Food
+78,Lisa Williams,user78@example.com,+1-842-539-9892,Los Angeles,Canada,51.75,Electronics
+79,Sarah Smith,user79@example.com,+1-701-232-9067,Houston,India,779.54,Sports
+80,Mike Brown,user80@example.com,+1-692-788-3598,Philadelphia,France,324.62,Clothing
+81,Lisa Smith,user81@example.com,+1-496-212-9550,San Jose,India,388.9,Books
+82,Mike Rodriguez,user82@example.com,+1-362-303-5074,Chicago,Australia,348.11,Clothing
+83,Sarah Miller,user83@example.com,+1-533-582-3565,San Diego,Japan,174.02,Books
+84,Chris Davis,user84@example.com,+1-866-308-4871,New York,UK,563.37,Books
+85,Mike Brown,user85@example.com,+1-828-875-6114,San Antonio,Brazil,142.78,Health
+86,Sarah Rodriguez,user86@example.com,+1-557-272-1217,San Jose,Australia,803.73,Clothing
+87,Sarah Miller,user87@example.com,+1-958-559-6216,Phoenix,Canada,957.05,Electronics
+88,Sarah Smith,user88@example.com,+1-540-921-4998,Dallas,Brazil,594.0,Health
+89,Alex Brown,user89@example.com,+1-349-318-3626,San Jose,Canada,934.91,Food
+90,Mike Garcia,user90@example.com,+1-871-803-9739,Los Angeles,Canada,500.82,Clothing
+91,Jane Williams,user91@example.com,+1-631-728-5571,Los Angeles,Japan,950.5,Clothing
+92,Emma Jones,user92@example.com,+1-819-759-9182,Los Angeles,Australia,106.15,Food
+93,Sarah Garcia,user93@example.com,+1-199-397-5626,San Jose,Germany,900.16,Sports
+94,Mike Jones,user94@example.com,+1-873-116-8636,Los Angeles,Mexico,773.58,Books
+95,Alex Jones,user95@example.com,+1-997-898-4802,Chicago,Mexico,247.24,Travel
+96,Chris Miller,user96@example.com,+1-691-499-5761,San Antonio,UK,347.12,Health
+97,David Miller,user97@example.com,+1-597-964-5936,San Jose,India,495.76,Books
+98,Chris Jones,user98@example.com,+1-489-382-2868,San Jose,UK,318.02,Health
+99,Jane Brown,user99@example.com,+1-735-561-8670,Philadelphia,France,725.59,Clothing
+100,Emma Johnson,user100@example.com,+1-918-840-2978,Los Angeles,France,805.22,Books
+101,Alex Rodriguez,user101@example.com,+1-899-432-2204,Chicago,Brazil,488.95,Health
+102,Lisa Jones,user102@example.com,+1-940-903-8757,New York,UK,698.03,Electronics
+103,John Brown,user103@example.com,+1-440-621-7096,Philadelphia,Japan,836.15,Books
+104,Mike Smith,user104@example.com,+1-194-765-9929,Dallas,India,32.06,Food
+105,Jane Williams,user105@example.com,+1-601-963-4985,Los Angeles,Canada,792.63,Clothing
+106,Anna Brown,user106@example.com,+1-524-487-2705,Philadelphia,India,91.17,Sports
+107,David Smith,user107@example.com,+1-788-698-4157,New York,Mexico,876.71,Food
+108,Jane Smith,user108@example.com,+1-516-122-6790,San Diego,Japan,578.62,Sports
+109,Mike Brown,user109@example.com,+1-622-104-4529,Phoenix,India,327.94,Travel
+110,Lisa Davis,user110@example.com,+1-760-627-7514,Los Angeles,India,132.97,Food
+111,Chris Martinez,user111@example.com,+1-647-530-9268,San Antonio,Australia,19.45,Electronics
+112,Alex Williams,user112@example.com,+1-191-368-6303,San Jose,Germany,547.13,Sports
+113,Alex Smith,user113@example.com,+1-579-155-9046,Houston,Canada,106.78,Books
+114,Sarah Johnson,user114@example.com,+1-550-824-9193,San Antonio,UK,103.99,Food
+115,John Rodriguez,user115@example.com,+1-439-707-8950,New York,USA,791.95,Books
+116,Sarah Smith,user116@example.com,+1-455-425-7766,San Jose,Japan,487.0,Travel
+117,Chris Martinez,user117@example.com,+1-889-642-3767,Phoenix,India,153.38,Travel
+118,Emma Brown,user118@example.com,+1-853-606-1983,Phoenix,India,362.19,Travel
+119,Chris Jones,user119@example.com,+1-969-192-4975,Philadelphia,France,518.96,Electronics
+120,Chris Miller,user120@example.com,+1-564-307-3672,San Jose,Canada,747.49,Food
+121,Anna Davis,user121@example.com,+1-627-989-6133,Houston,Mexico,632.26,Books
+122,Mike Jones,user122@example.com,+1-269-700-5436,New York,Japan,307.96,Food
+123,David Brown,user123@example.com,+1-773-624-6598,Dallas,Australia,527.48,Books
+124,Mike Rodriguez,user124@example.com,+1-622-865-5764,Chicago,Mexico,572.58,Electronics
+125,Emma Miller,user125@example.com,+1-952-139-7311,San Diego,India,825.69,Travel
+126,Jane Smith,user126@example.com,+1-475-609-6182,Chicago,USA,167.89,Sports
+127,Alex Garcia,user127@example.com,+1-288-600-4103,Philadelphia,UK,245.93,Books
+128,John Jones,user128@example.com,+1-396-805-8306,Chicago,UK,756.7,Electronics
+129,Alex Miller,user129@example.com,+1-548-304-8129,San Jose,UK,779.43,Electronics
+130,Lisa Garcia,user130@example.com,+1-651-429-3511,San Antonio,France,163.35,Travel
+131,Alex Jones,user131@example.com,+1-966-294-6669,San Jose,Mexico,672.12,Clothing
+132,Anna Williams,user132@example.com,+1-743-781-1013,New York,UK,173.76,Sports
+133,David Miller,user133@example.com,+1-935-765-6471,New York,Germany,302.17,Travel
+134,Mike Smith,user134@example.com,+1-737-291-3413,Phoenix,Brazil,832.48,Clothing
+135,Emma Martinez,user135@example.com,+1-171-893-1197,Los Angeles,Canada,238.86,Travel
+136,John Garcia,user136@example.com,+1-853-270-9539,Houston,Mexico,595.72,Electronics
+137,David Garcia,user137@example.com,+1-155-481-1754,Houston,Mexico,815.36,Sports
+138,Mike Miller,user138@example.com,+1-256-870-5251,Dallas,Canada,234.1,Books
+139,Anna Williams,user139@example.com,+1-982-620-5660,Chicago,Brazil,18.92,Health
+140,Emma Rodriguez,user140@example.com,+1-660-548-2604,Chicago,USA,651.69,Travel
+141,Jane Davis,user141@example.com,+1-193-615-1962,Phoenix,Australia,120.28,Sports
+142,Mike Miller,user142@example.com,+1-905-746-6388,Chicago,Canada,794.94,Sports
+143,Mike Williams,user143@example.com,+1-837-980-4089,San Antonio,Japan,401.86,Sports
+144,Chris Davis,user144@example.com,+1-286-484-8935,San Antonio,Japan,357.97,Food
+145,Anna Miller,user145@example.com,+1-284-280-2376,San Antonio,Germany,35.49,Sports
+146,Emma Jones,user146@example.com,+1-120-986-9269,New York,Mexico,320.88,Electronics
+147,Anna Martinez,user147@example.com,+1-680-935-6615,San Diego,Germany,191.56,Books
+148,Alex Martinez,user148@example.com,+1-777-617-4653,San Antonio,Mexico,954.91,Electronics
+149,Anna Smith,user149@example.com,+1-400-675-5244,Philadelphia,Japan,597.23,Travel
+150,Jane Williams,user150@example.com,+1-185-981-2529,Houston,Mexico,874.73,Books
+151,Emma Johnson,user151@example.com,+1-435-515-8580,San Antonio,Germany,296.88,Books
+152,Jane Brown,user152@example.com,+1-546-817-1189,San Jose,Canada,801.35,Sports
+153,John Garcia,user153@example.com,+1-511-747-6050,Dallas,USA,636.69,Books
+154,Anna Williams,user154@example.com,+1-583-974-1930,Dallas,Brazil,479.58,Travel
+155,Lisa Johnson,user155@example.com,+1-419-391-7464,Los Angeles,Germany,498.77,Electronics
+156,David Garcia,user156@example.com,+1-143-325-1150,San Diego,India,263.23,Travel
+157,Sarah Miller,user157@example.com,+1-517-542-6358,Philadelphia,India,391.92,Travel
+158,John Garcia,user158@example.com,+1-743-120-4451,Houston,USA,302.36,Sports
+159,Alex Jones,user159@example.com,+1-306-663-3671,Phoenix,France,308.8,Food
+160,David Williams,user160@example.com,+1-452-722-8284,Phoenix,Australia,310.29,Books
+161,Jane Miller,user161@example.com,+1-615-964-7837,New York,Canada,883.25,Health
+162,David Martinez,user162@example.com,+1-821-349-1349,San Diego,Mexico,131.66,Books
+163,Jane Johnson,user163@example.com,+1-485-531-4229,New York,Australia,45.17,Travel
+164,Alex Brown,user164@example.com,+1-172-963-4428,Dallas,Mexico,253.11,Books
+165,Anna Miller,user165@example.com,+1-469-911-1424,San Diego,Australia,979.78,Electronics
+166,Mike Garcia,user166@example.com,+1-892-311-4049,Los Angeles,Australia,922.74,Electronics
+167,Alex Johnson,user167@example.com,+1-993-373-1899,San Jose,India,333.31,Clothing
+168,Jane Johnson,user168@example.com,+1-848-402-9370,New York,USA,139.08,Electronics
+169,David Smith,user169@example.com,+1-142-294-1406,Chicago,Japan,690.71,Sports
+170,Lisa Rodriguez,user170@example.com,+1-528-374-7814,Los Angeles,Australia,334.23,Health
+171,Jane Davis,user171@example.com,+1-130-621-1160,Chicago,Japan,146.85,Travel
+172,Jane Garcia,user172@example.com,+1-694-251-8996,New York,France,672.51,Food
+173,Sarah Garcia,user173@example.com,+1-713-793-9053,San Antonio,Australia,892.43,Health
+174,Alex Davis,user174@example.com,+1-355-912-9226,San Diego,Canada,708.92,Electronics
+175,Chris Smith,user175@example.com,+1-559-632-4716,San Diego,Australia,936.46,Health
+176,Jane Garcia,user176@example.com,+1-659-571-3485,Philadelphia,Australia,993.16,Electronics
+177,Sarah Martinez,user177@example.com,+1-181-942-2441,Los Angeles,Australia,104.51,Clothing
+178,Emma Williams,user178@example.com,+1-934-618-6066,Los Angeles,Brazil,456.83,Travel
+179,Jane Garcia,user179@example.com,+1-403-992-3784,Phoenix,UK,242.35,Books
+180,Jane Brown,user180@example.com,+1-507-908-9993,Los Angeles,USA,251.61,Clothing
+181,Jane Williams,user181@example.com,+1-976-940-7628,New York,USA,105.1,Electronics
+182,Sarah Davis,user182@example.com,+1-219-483-8530,New York,France,237.54,Travel
+183,Chris Jones,user183@example.com,+1-911-677-6702,Phoenix,UK,599.99,Books
+184,Jane Miller,user184@example.com,+1-393-667-7108,San Antonio,USA,427.85,Food
+185,Chris Garcia,user185@example.com,+1-356-678-2802,Los Angeles,UK,996.45,Books
+186,Lisa Smith,user186@example.com,+1-743-865-9180,San Diego,Mexico,351.27,Travel
+187,Mike Davis,user187@example.com,+1-235-384-6826,San Jose,Australia,469.46,Travel
+188,Jane Johnson,user188@example.com,+1-581-502-4012,Phoenix,India,178.07,Health
+189,David Smith,user189@example.com,+1-732-973-2831,Los Angeles,India,183.2,Sports
+190,Emma Davis,user190@example.com,+1-233-829-7407,New York,Canada,744.05,Electronics
+191,John Williams,user191@example.com,+1-164-853-7632,San Diego,USA,513.89,Books
+192,Chris Garcia,user192@example.com,+1-361-112-5825,New York,Germany,293.37,Clothing
+193,Jane Garcia,user193@example.com,+1-680-282-4221,Chicago,Germany,598.23,Health
+194,Jane Williams,user194@example.com,+1-465-584-7819,Chicago,UK,533.16,Health
+195,Jane Brown,user195@example.com,+1-386-551-1827,Dallas,Germany,932.65,Electronics
+196,Sarah Brown,user196@example.com,+1-665-562-9308,Houston,Australia,406.41,Clothing
+197,Lisa Smith,user197@example.com,+1-603-797-4045,Philadelphia,India,266.73,Clothing
+198,Emma Smith,user198@example.com,+1-369-829-4727,Dallas,Australia,683.67,Health
+199,John Rodriguez,user199@example.com,+1-692-160-6843,Dallas,India,182.01,Health
+200,Anna Jones,user200@example.com,+1-923-854-8865,Dallas,Germany,374.05,Health
+201,Lisa Johnson,user201@example.com,+1-599-876-3877,Dallas,UK,613.97,Health
+202,Emma Williams,user202@example.com,+1-455-613-5811,San Diego,France,362.34,Clothing
+203,John Williams,user203@example.com,+1-129-216-7307,San Diego,Australia,55.81,Sports
+204,Lisa Johnson,user204@example.com,+1-279-236-7098,New York,Brazil,44.49,Sports
+205,Mike Johnson,user205@example.com,+1-689-277-5021,Philadelphia,Brazil,242.39,Sports
+206,Lisa Martinez,user206@example.com,+1-469-589-3841,New York,USA,284.01,Electronics
+207,Emma Smith,user207@example.com,+1-678-142-5848,New York,Canada,135.26,Food
+208,Emma Smith,user208@example.com,+1-468-571-8381,San Jose,Mexico,548.79,Health
+209,Lisa Davis,user209@example.com,+1-415-999-6023,San Diego,Canada,107.6,Books
+210,David Brown,user210@example.com,+1-158-194-3887,Los Angeles,France,428.17,Food
+211,Mike Williams,user211@example.com,+1-614-546-4013,Dallas,Japan,533.83,Electronics
+212,Alex Martinez,user212@example.com,+1-249-488-5085,Phoenix,Brazil,465.81,Books
+213,Anna Garcia,user213@example.com,+1-172-493-3172,San Antonio,Canada,101.58,Books
+214,Anna Davis,user214@example.com,+1-946-954-2262,New York,Japan,586.89,Health
+215,Chris Garcia,user215@example.com,+1-944-457-5521,San Jose,Brazil,537.6,Books
+216,John Smith,user216@example.com,+1-162-989-5354,Phoenix,Japan,114.91,Books
+217,Lisa Jones,user217@example.com,+1-423-345-6956,Los Angeles,Australia,977.65,Health
+218,Chris Garcia,user218@example.com,+1-708-188-9183,Dallas,Brazil,483.89,Health
+219,Alex Jones,user219@example.com,+1-279-920-1821,New York,India,987.11,Electronics
+220,Lisa Brown,user220@example.com,+1-170-283-3657,Chicago,UK,126.53,Travel
+221,David Smith,user221@example.com,+1-646-511-6566,Chicago,Germany,602.2,Food
+222,Anna Williams,user222@example.com,+1-764-884-4879,Houston,Germany,211.49,Books
+223,Lisa Brown,user223@example.com,+1-761-328-9487,San Jose,France,720.29,Travel
+224,Mike Martinez,user224@example.com,+1-590-272-6933,San Jose,Mexico,839.53,Electronics
+225,Alex Davis,user225@example.com,+1-433-373-8043,Chicago,Brazil,598.23,Clothing
+226,Emma Davis,user226@example.com,+1-469-901-6076,Chicago,UK,639.22,Sports
+227,Mike Jones,user227@example.com,+1-551-967-2017,Philadelphia,Mexico,609.69,Sports
+228,Sarah Miller,user228@example.com,+1-407-865-4028,Houston,Brazil,38.41,Electronics
+229,Lisa Jones,user229@example.com,+1-427-974-7758,Phoenix,USA,323.53,Food
+230,Anna Williams,user230@example.com,+1-950-451-8847,San Diego,UK,682.11,Health
+231,Emma Garcia,user231@example.com,+1-989-869-2926,Philadelphia,Australia,865.88,Books
+232,Anna Smith,user232@example.com,+1-264-635-2823,Los Angeles,USA,881.59,Electronics
+233,David Miller,user233@example.com,+1-800-594-1365,Philadelphia,USA,521.06,Health
+234,Lisa Davis,user234@example.com,+1-948-554-7596,Houston,France,680.5,Food
+235,Mike Martinez,user235@example.com,+1-664-930-1229,New York,Brazil,430.63,Travel
+236,Alex Smith,user236@example.com,+1-798-299-1660,San Jose,Brazil,197.44,Books
+237,Anna Williams,user237@example.com,+1-674-543-9124,Philadelphia,Japan,956.22,Sports
+238,Chris Smith,user238@example.com,+1-996-699-8829,San Jose,France,916.27,Sports
+239,Lisa Johnson,user239@example.com,+1-669-967-6224,San Jose,India,885.29,Books
+240,Jane Brown,user240@example.com,+1-703-487-7509,Dallas,Australia,814.62,Books
+241,Alex Davis,user241@example.com,+1-936-845-1412,San Diego,USA,590.34,Food
+242,Anna Brown,user242@example.com,+1-165-761-7543,Philadelphia,Germany,117.07,Electronics
+243,Lisa Brown,user243@example.com,+1-408-137-9088,Houston,France,11.53,Food
+244,John Johnson,user244@example.com,+1-837-352-9635,San Antonio,France,604.32,Electronics
+245,Chris Martinez,user245@example.com,+1-153-786-9232,Dallas,Germany,113.4,Books
+246,Lisa Martinez,user246@example.com,+1-931-784-8563,Philadelphia,France,779.39,Health
+247,Emma Garcia,user247@example.com,+1-234-890-9856,San Jose,Canada,577.21,Health
+248,Jane Smith,user248@example.com,+1-103-484-6847,San Antonio,Brazil,565.36,Health
+249,Chris Smith,user249@example.com,+1-911-667-7747,Houston,Germany,22.16,Electronics
+250,Alex Davis,user250@example.com,+1-840-493-4284,Chicago,UK,444.56,Electronics
+251,Chris Martinez,user251@example.com,+1-888-580-3782,New York,USA,131.14,Books
+252,John Williams,user252@example.com,+1-608-296-7758,Philadelphia,Australia,199.56,Food
+253,Anna Brown,user253@example.com,+1-468-527-6625,Los Angeles,USA,694.63,Health
+254,Sarah Smith,user254@example.com,+1-175-686-1741,San Jose,Australia,606.55,Books
+255,Lisa Williams,user255@example.com,+1-192-742-7805,Dallas,India,582.65,Travel
+256,Sarah Miller,user256@example.com,+1-988-479-6362,Houston,Mexico,493.94,Books
+257,Jane Rodriguez,user257@example.com,+1-231-157-6090,Philadelphia,Canada,405.41,Clothing
+258,Chris Davis,user258@example.com,+1-364-122-4412,Chicago,Japan,365.84,Books
+259,Alex Smith,user259@example.com,+1-849-436-3987,Houston,Japan,171.02,Health
+260,Chris Williams,user260@example.com,+1-648-309-1963,New York,Australia,639.34,Health
+261,David Rodriguez,user261@example.com,+1-644-824-9248,New York,Mexico,685.23,Travel
+262,Emma Smith,user262@example.com,+1-687-166-5558,Philadelphia,Germany,593.75,Food
+263,David Brown,user263@example.com,+1-678-981-5827,Houston,UK,380.77,Books
+264,John Martinez,user264@example.com,+1-389-973-9238,Phoenix,Australia,124.5,Sports
+265,Alex Miller,user265@example.com,+1-546-350-3720,San Antonio,Canada,981.99,Electronics
+266,Sarah Garcia,user266@example.com,+1-200-384-9158,San Diego,France,289.36,Electronics
+267,John Smith,user267@example.com,+1-953-629-8631,Philadelphia,Japan,98.59,Electronics
+268,Jane Davis,user268@example.com,+1-371-578-6090,New York,France,803.69,Electronics
+269,Chris Smith,user269@example.com,+1-534-227-2283,New York,Mexico,241.02,Travel
+270,Lisa Davis,user270@example.com,+1-262-304-6577,San Jose,Australia,303.25,Health
+271,Jane Martinez,user271@example.com,+1-710-103-3329,San Diego,India,274.97,Sports
+272,Mike Miller,user272@example.com,+1-824-923-9315,San Antonio,Canada,582.21,Sports
+273,David Miller,user273@example.com,+1-857-569-6596,San Diego,Japan,407.07,Clothing
+274,Jane Williams,user274@example.com,+1-382-790-2191,New York,Germany,84.8,Travel
+275,John Brown,user275@example.com,+1-868-387-9363,Dallas,Germany,357.76,Health
+276,John Jones,user276@example.com,+1-533-531-1430,Chicago,Brazil,199.96,Clothing
+277,John Jones,user277@example.com,+1-870-228-2561,San Diego,Australia,448.12,Food
+278,Lisa Williams,user278@example.com,+1-904-839-8668,Phoenix,UK,561.46,Health
+279,Anna Smith,user279@example.com,+1-524-297-2554,Los Angeles,UK,616.71,Food
+280,Alex Miller,user280@example.com,+1-524-944-3951,Chicago,USA,887.41,Travel
+281,Emma Davis,user281@example.com,+1-195-106-9669,New York,India,918.13,Food
+282,John Martinez,user282@example.com,+1-782-286-9262,Dallas,India,57.71,Travel
+283,Lisa Martinez,user283@example.com,+1-103-792-9751,Dallas,Japan,912.17,Electronics
+284,Lisa Smith,user284@example.com,+1-473-919-3136,Phoenix,Mexico,39.6,Food
+285,David Martinez,user285@example.com,+1-101-106-2827,Phoenix,India,611.06,Clothing
+286,David Garcia,user286@example.com,+1-578-275-1389,Phoenix,Canada,434.48,Books
+287,Mike Rodriguez,user287@example.com,+1-465-751-7743,Dallas,France,71.02,Food
+288,Mike Williams,user288@example.com,+1-404-369-2510,Los Angeles,Germany,207.34,Electronics
+289,Emma Miller,user289@example.com,+1-271-898-2620,San Diego,Australia,361.88,Electronics
+290,Lisa Jones,user290@example.com,+1-207-424-9597,San Diego,UK,715.81,Books
+291,Emma Martinez,user291@example.com,+1-730-662-4718,San Antonio,Australia,482.14,Electronics
+292,Lisa Rodriguez,user292@example.com,+1-263-581-6401,New York,Mexico,492.25,Electronics
+293,Emma Smith,user293@example.com,+1-371-575-7341,Chicago,USA,715.0,Books
+294,Alex Garcia,user294@example.com,+1-760-975-8895,Chicago,UK,479.97,Sports
+295,David Davis,user295@example.com,+1-336-359-5495,San Antonio,France,66.03,Electronics
+296,Lisa Williams,user296@example.com,+1-886-163-8965,Dallas,India,275.34,Sports
+297,John Jones,user297@example.com,+1-378-537-7034,San Antonio,Mexico,630.4,Clothing
+298,Alex Williams,user298@example.com,+1-134-666-6549,Houston,Australia,765.53,Books
+299,Jane Brown,user299@example.com,+1-817-231-4840,Phoenix,Australia,156.57,Health
+300,David Johnson,user300@example.com,+1-750-807-5527,San Antonio,Mexico,606.81,Travel
+301,Mike Davis,user301@example.com,+1-432-743-1542,Dallas,USA,143.76,Sports
+302,Mike Brown,user302@example.com,+1-567-468-1635,Houston,UK,929.52,Food
+303,Chris Rodriguez,user303@example.com,+1-255-924-7786,San Antonio,India,184.47,Books
+304,Anna Martinez,user304@example.com,+1-933-690-9784,San Diego,Canada,669.17,Clothing
+305,John Rodriguez,user305@example.com,+1-544-377-1027,Philadelphia,UK,455.44,Food
+306,John Johnson,user306@example.com,+1-551-293-8781,Dallas,Australia,16.59,Food
+307,Anna Garcia,user307@example.com,+1-804-304-6676,Los Angeles,Mexico,275.08,Travel
+308,Lisa Miller,user308@example.com,+1-601-897-4329,Dallas,Japan,608.05,Health
+309,David Brown,user309@example.com,+1-178-240-3006,San Antonio,UK,901.97,Sports
+310,Jane Williams,user310@example.com,+1-496-856-1031,San Jose,India,44.77,Travel
+311,Mike Williams,user311@example.com,+1-572-449-7346,Chicago,Germany,662.91,Electronics
+312,David Williams,user312@example.com,+1-727-442-9629,San Jose,Mexico,275.24,Sports
+313,Lisa Jones,user313@example.com,+1-858-418-4605,Los Angeles,Germany,348.2,Sports
+314,Alex Rodriguez,user314@example.com,+1-880-332-5274,New York,Canada,603.03,Electronics
+315,David Johnson,user315@example.com,+1-891-104-1444,Dallas,India,334.73,Food
+316,Alex Smith,user316@example.com,+1-612-479-8904,Los Angeles,Germany,202.38,Health
+317,Emma Martinez,user317@example.com,+1-839-477-1125,Chicago,UK,176.99,Travel
+318,Emma Brown,user318@example.com,+1-913-343-2695,Dallas,Germany,481.44,Books
+319,Chris Davis,user319@example.com,+1-413-473-1915,Dallas,Australia,695.49,Clothing
+320,Alex Davis,user320@example.com,+1-692-470-6845,Philadelphia,Australia,754.8,Travel
+321,Chris Brown,user321@example.com,+1-918-276-1270,Philadelphia,Japan,134.04,Clothing
+322,Alex Davis,user322@example.com,+1-133-191-1790,San Antonio,India,110.27,Sports
+323,Emma Johnson,user323@example.com,+1-917-522-2716,San Diego,UK,522.99,Books
+324,Lisa Johnson,user324@example.com,+1-343-595-2787,New York,Canada,448.38,Clothing
+325,Alex Garcia,user325@example.com,+1-826-828-1485,New York,Australia,96.76,Sports
+326,Chris Johnson,user326@example.com,+1-946-827-7569,San Antonio,Brazil,324.78,Travel
+327,Mike Davis,user327@example.com,+1-181-599-3745,Houston,Germany,717.65,Clothing
+328,Sarah Martinez,user328@example.com,+1-663-975-5220,Los Angeles,UK,766.97,Clothing
+329,Chris Smith,user329@example.com,+1-217-769-6222,Los Angeles,Brazil,848.71,Travel
+330,John Brown,user330@example.com,+1-148-992-5246,Houston,India,446.52,Books
+331,Anna Martinez,user331@example.com,+1-383-411-2205,Los Angeles,Australia,477.52,Travel
+332,Chris Brown,user332@example.com,+1-180-115-8157,New York,Mexico,425.19,Food
+333,Emma Miller,user333@example.com,+1-540-415-9832,Phoenix,Mexico,752.18,Clothing
+334,Anna Rodriguez,user334@example.com,+1-896-433-3741,San Jose,UK,118.62,Food
+335,Mike Jones,user335@example.com,+1-786-275-1479,Chicago,Canada,777.73,Books
+336,Chris Martinez,user336@example.com,+1-693-173-7564,San Diego,Australia,123.24,Books
+337,Jane Rodriguez,user337@example.com,+1-645-514-3693,Los Angeles,France,287.4,Sports
+338,John Rodriguez,user338@example.com,+1-596-349-5043,Dallas,Japan,792.0,Travel
+339,John Garcia,user339@example.com,+1-223-686-7734,Chicago,Canada,311.61,Clothing
+340,Alex Rodriguez,user340@example.com,+1-380-708-2538,Philadelphia,Japan,245.29,Electronics
+341,Alex Brown,user341@example.com,+1-743-739-7833,Houston,Australia,928.57,Food
+342,Jane Martinez,user342@example.com,+1-628-813-5736,San Antonio,Canada,255.69,Food
+343,Lisa Jones,user343@example.com,+1-111-961-2158,New York,Canada,657.64,Electronics
+344,Alex Garcia,user344@example.com,+1-569-704-1092,Dallas,India,760.86,Health
+345,Sarah Davis,user345@example.com,+1-993-496-8988,Phoenix,India,810.39,Health
+346,Mike Brown,user346@example.com,+1-218-623-1381,San Jose,UK,81.54,Food
+347,Alex Williams,user347@example.com,+1-443-274-3406,San Diego,India,912.68,Clothing
+348,Jane Smith,user348@example.com,+1-599-438-4169,New York,Mexico,476.54,Sports
+349,David Davis,user349@example.com,+1-447-120-1716,Dallas,Japan,946.98,Health
+350,Chris Garcia,user350@example.com,+1-968-455-9266,San Antonio,Canada,294.32,Books
+351,Chris Williams,user351@example.com,+1-437-986-1666,San Antonio,Mexico,457.56,Clothing
+352,Chris Davis,user352@example.com,+1-818-395-5507,Phoenix,Canada,622.13,Books
+353,Alex Martinez,user353@example.com,+1-198-927-3412,Philadelphia,Germany,280.22,Travel
+354,Lisa Garcia,user354@example.com,+1-399-110-1749,San Antonio,Japan,905.57,Clothing
+355,Alex Davis,user355@example.com,+1-599-240-6739,San Jose,USA,422.46,Books
+356,John Martinez,user356@example.com,+1-701-568-9759,San Jose,USA,333.19,Electronics
+357,Anna Rodriguez,user357@example.com,+1-412-283-3596,Chicago,Canada,789.29,Books
+358,Lisa Miller,user358@example.com,+1-405-263-2871,Philadelphia,Brazil,122.23,Travel
+359,John Davis,user359@example.com,+1-356-892-5297,Chicago,France,526.87,Sports
+360,Lisa Johnson,user360@example.com,+1-556-115-8163,Philadelphia,France,177.58,Food
+361,Sarah Williams,user361@example.com,+1-793-238-7585,San Antonio,Brazil,780.85,Clothing
+362,Jane Rodriguez,user362@example.com,+1-845-943-1651,Los Angeles,Canada,598.17,Sports
+363,John Jones,user363@example.com,+1-857-889-2701,San Jose,France,139.88,Health
+364,Anna Williams,user364@example.com,+1-191-662-1539,San Jose,USA,483.36,Food
+365,John Jones,user365@example.com,+1-179-547-3239,Los Angeles,Mexico,238.32,Electronics
+366,Anna Miller,user366@example.com,+1-822-714-8925,San Jose,Mexico,820.82,Travel
+367,Emma Smith,user367@example.com,+1-877-335-6637,Philadelphia,Brazil,446.15,Electronics
+368,Anna Smith,user368@example.com,+1-913-628-4812,San Jose,Australia,889.41,Books
+369,Lisa Johnson,user369@example.com,+1-755-517-8233,San Jose,USA,452.24,Books
+370,Sarah Jones,user370@example.com,+1-645-825-9363,Phoenix,Mexico,408.05,Health
+371,Jane Williams,user371@example.com,+1-708-273-8776,San Diego,Australia,734.78,Travel
+372,Alex Williams,user372@example.com,+1-759-628-2304,San Diego,Germany,624.92,Health
+373,David Smith,user373@example.com,+1-844-221-5527,Dallas,Germany,553.59,Clothing
+374,Jane Martinez,user374@example.com,+1-770-786-1055,Houston,Australia,559.18,Sports
+375,John Martinez,user375@example.com,+1-571-312-2044,Houston,Brazil,871.11,Clothing
+376,Mike Johnson,user376@example.com,+1-935-666-4969,San Antonio,India,305.14,Health
+377,David Smith,user377@example.com,+1-335-419-6896,San Diego,UK,690.41,Books
+378,Chris Brown,user378@example.com,+1-983-203-5812,San Diego,Brazil,848.49,Travel
+379,David Williams,user379@example.com,+1-684-333-1345,Dallas,France,975.67,Travel
+380,Lisa Smith,user380@example.com,+1-718-515-8311,New York,Mexico,771.8,Electronics
+381,Jane Smith,user381@example.com,+1-557-203-1254,San Antonio,Germany,13.87,Travel
+382,David Miller,user382@example.com,+1-863-110-7425,Philadelphia,France,963.75,Travel
+383,Alex Williams,user383@example.com,+1-919-446-7772,New York,Japan,888.88,Clothing
+384,Jane Rodriguez,user384@example.com,+1-422-525-8587,Dallas,Mexico,778.74,Books
+385,David Rodriguez,user385@example.com,+1-455-632-4744,San Antonio,Australia,722.05,Books
+386,John Davis,user386@example.com,+1-968-264-3872,Dallas,Australia,13.29,Travel
+387,Lisa Johnson,user387@example.com,+1-690-906-9913,New York,Germany,868.99,Electronics
+388,Chris Garcia,user388@example.com,+1-594-127-7763,Los Angeles,Brazil,635.08,Books
+389,Emma Smith,user389@example.com,+1-474-862-6045,Los Angeles,India,30.59,Travel
+390,Alex Williams,user390@example.com,+1-378-768-4243,New York,Japan,435.32,Food
+391,Jane Jones,user391@example.com,+1-575-874-4062,San Jose,Brazil,564.13,Health
+392,Sarah Williams,user392@example.com,+1-331-439-6326,Philadelphia,Canada,42.43,Health
+393,Lisa Rodriguez,user393@example.com,+1-248-127-5891,Chicago,Japan,506.36,Books
+394,Alex Rodriguez,user394@example.com,+1-668-624-3756,San Jose,Germany,452.48,Travel
+395,Jane Williams,user395@example.com,+1-389-497-7308,San Jose,Japan,122.23,Electronics
+396,Chris Williams,user396@example.com,+1-862-935-7036,New York,Japan,797.18,Health
+397,David Brown,user397@example.com,+1-333-842-4665,San Antonio,France,469.71,Books
+398,Emma Miller,user398@example.com,+1-265-620-2956,Houston,Germany,420.87,Sports
+399,Sarah Davis,user399@example.com,+1-529-604-4490,Los Angeles,UK,838.89,Clothing
+400,Lisa Rodriguez,user400@example.com,+1-556-960-5692,Houston,France,411.05,Health
+401,Sarah Davis,user401@example.com,+1-858-771-8137,Chicago,Canada,934.64,Travel
+402,Sarah Garcia,user402@example.com,+1-787-766-5662,New York,India,184.06,Food
+403,Jane Miller,user403@example.com,+1-985-393-7092,Dallas,USA,513.21,Clothing
+404,David Brown,user404@example.com,+1-208-268-6040,San Jose,Japan,890.53,Sports
+405,Alex Martinez,user405@example.com,+1-455-362-2282,Chicago,USA,328.86,Books
+406,David Smith,user406@example.com,+1-818-817-4372,Philadelphia,Brazil,612.14,Clothing
+407,Anna Johnson,user407@example.com,+1-287-853-7666,San Diego,Japan,978.79,Travel
+408,Emma Smith,user408@example.com,+1-442-576-9934,Phoenix,Australia,784.23,Health
+409,Jane Williams,user409@example.com,+1-338-465-1965,San Antonio,Japan,691.18,Sports
+410,John Martinez,user410@example.com,+1-674-965-9117,Chicago,Canada,534.01,Electronics
+411,John Davis,user411@example.com,+1-276-579-5243,San Diego,India,747.7,Health
+412,Anna Jones,user412@example.com,+1-977-148-3731,New York,Brazil,354.72,Travel
+413,Lisa Brown,user413@example.com,+1-669-467-3891,Dallas,Brazil,785.52,Food
+414,Anna Smith,user414@example.com,+1-832-324-4743,New York,Brazil,729.87,Health
+415,David Miller,user415@example.com,+1-671-675-1557,San Jose,India,588.41,Clothing
+416,Alex Miller,user416@example.com,+1-137-215-7485,Dallas,Mexico,354.06,Travel
+417,Jane Williams,user417@example.com,+1-969-915-2105,Philadelphia,India,381.82,Books
+418,Mike Martinez,user418@example.com,+1-597-745-3155,New York,Japan,617.28,Food
+419,Chris Martinez,user419@example.com,+1-916-877-8967,San Diego,Germany,719.17,Electronics
+420,Jane Rodriguez,user420@example.com,+1-271-880-5459,Phoenix,Canada,905.22,Books
+421,Sarah Garcia,user421@example.com,+1-215-938-2397,New York,Canada,277.22,Clothing
+422,David Davis,user422@example.com,+1-258-849-9321,Phoenix,USA,146.78,Electronics
+423,Lisa Garcia,user423@example.com,+1-522-106-7078,Phoenix,Mexico,773.51,Travel
+424,Alex Williams,user424@example.com,+1-214-543-2835,Los Angeles,India,250.72,Health
+425,Emma Jones,user425@example.com,+1-842-434-3085,Chicago,Australia,152.39,Travel
+426,Anna Rodriguez,user426@example.com,+1-226-266-2546,Los Angeles,Germany,368.9,Health
+427,Jane Garcia,user427@example.com,+1-720-162-6478,Dallas,Japan,421.0,Travel
+428,Anna Martinez,user428@example.com,+1-491-771-5295,Philadelphia,Japan,485.92,Travel
+429,Chris Jones,user429@example.com,+1-215-188-3136,San Antonio,Germany,975.51,Books
+430,Alex Garcia,user430@example.com,+1-881-277-8016,San Jose,France,665.34,Electronics
+431,Emma Johnson,user431@example.com,+1-509-412-4766,San Diego,France,26.6,Electronics
+432,Sarah Garcia,user432@example.com,+1-490-122-4553,Houston,Mexico,562.92,Electronics
+433,Emma Miller,user433@example.com,+1-322-903-9315,Phoenix,France,527.46,Electronics
+434,John Miller,user434@example.com,+1-518-469-8245,Dallas,Mexico,881.42,Books
+435,Sarah Rodriguez,user435@example.com,+1-580-951-2554,Houston,Australia,369.51,Health
+436,Emma Davis,user436@example.com,+1-857-430-9926,Phoenix,Australia,291.98,Clothing
+437,Emma Rodriguez,user437@example.com,+1-997-828-1346,Dallas,Canada,770.26,Clothing
+438,Sarah Johnson,user438@example.com,+1-673-485-8304,New York,Australia,650.7,Health
+439,Sarah Williams,user439@example.com,+1-644-571-8615,Phoenix,Brazil,804.43,Sports
+440,Anna Jones,user440@example.com,+1-377-573-6411,San Jose,France,721.82,Food
+441,Jane Johnson,user441@example.com,+1-257-240-4865,San Diego,Brazil,825.07,Clothing
+442,Jane Rodriguez,user442@example.com,+1-733-872-6638,Phoenix,France,47.56,Books
+443,Mike Rodriguez,user443@example.com,+1-962-124-9425,Houston,UK,688.1,Food
+444,Alex Smith,user444@example.com,+1-709-533-8333,San Jose,France,961.52,Travel
+445,John Garcia,user445@example.com,+1-122-934-9418,Chicago,UK,382.78,Books
+446,Emma Johnson,user446@example.com,+1-975-668-1218,Philadelphia,Australia,694.07,Sports
+447,Emma Garcia,user447@example.com,+1-158-477-8651,New York,USA,804.05,Clothing
+448,Alex Miller,user448@example.com,+1-266-900-2905,Dallas,Brazil,162.64,Sports
+449,Sarah Jones,user449@example.com,+1-904-799-2894,Houston,Australia,166.02,Travel
+450,Lisa Smith,user450@example.com,+1-449-843-3574,Philadelphia,UK,428.3,Clothing
+451,Jane Smith,user451@example.com,+1-531-226-3864,Dallas,Brazil,875.08,Books
+452,David Brown,user452@example.com,+1-638-672-4640,Los Angeles,Japan,505.61,Books
+453,Sarah Martinez,user453@example.com,+1-531-666-6687,Dallas,USA,55.87,Electronics
+454,Alex Williams,user454@example.com,+1-264-533-8625,San Jose,UK,547.11,Health
+455,Jane Rodriguez,user455@example.com,+1-621-536-6306,Phoenix,USA,556.96,Books
+456,Sarah Smith,user456@example.com,+1-966-234-1285,Philadelphia,Australia,395.19,Sports
+457,Lisa Jones,user457@example.com,+1-338-427-9434,Chicago,Canada,190.08,Health
+458,Anna Brown,user458@example.com,+1-948-769-1657,Phoenix,Canada,983.28,Health
+459,David Davis,user459@example.com,+1-791-883-3847,Philadelphia,Germany,537.82,Health
+460,Alex Smith,user460@example.com,+1-759-671-4996,Phoenix,Mexico,867.14,Clothing
+461,John Brown,user461@example.com,+1-558-403-2469,Los Angeles,Japan,180.69,Food
+462,David Martinez,user462@example.com,+1-807-821-5183,San Antonio,France,904.97,Travel
+463,Lisa Johnson,user463@example.com,+1-977-700-6269,New York,Australia,435.5,Sports
+464,Anna Brown,user464@example.com,+1-655-647-9861,Philadelphia,Germany,67.65,Clothing
+465,Chris Miller,user465@example.com,+1-386-383-1063,New York,USA,190.59,Clothing
+466,Mike Brown,user466@example.com,+1-165-238-9816,Philadelphia,Mexico,813.02,Clothing
+467,Emma Williams,user467@example.com,+1-892-858-4947,Chicago,India,245.56,Health
+468,Lisa Martinez,user468@example.com,+1-895-961-6282,Phoenix,Australia,490.53,Electronics
+469,Sarah Davis,user469@example.com,+1-329-527-9346,New York,India,350.07,Travel
+470,Mike Garcia,user470@example.com,+1-356-415-6943,Chicago,Germany,88.93,Sports
+471,David Garcia,user471@example.com,+1-840-295-4534,San Antonio,Australia,496.87,Electronics
+472,Mike Jones,user472@example.com,+1-204-872-8188,Philadelphia,Australia,295.39,Travel
+473,Emma Williams,user473@example.com,+1-660-696-1386,Phoenix,France,828.61,Electronics
+474,Chris Williams,user474@example.com,+1-464-436-9899,Houston,France,922.12,Sports
+475,Anna Jones,user475@example.com,+1-585-617-7425,Phoenix,Mexico,61.84,Clothing
+476,Emma Williams,user476@example.com,+1-954-332-4218,Houston,Japan,476.6,Travel
+477,Chris Rodriguez,user477@example.com,+1-451-226-1789,New York,Australia,373.46,Health
+478,Alex Jones,user478@example.com,+1-809-665-1445,New York,Germany,572.09,Clothing
+479,John Williams,user479@example.com,+1-982-136-8817,Dallas,Germany,984.76,Electronics
+480,Chris Smith,user480@example.com,+1-477-271-6594,Phoenix,Canada,967.66,Food
+481,Jane Rodriguez,user481@example.com,+1-124-120-4506,Los Angeles,Australia,588.77,Health
+482,Jane Davis,user482@example.com,+1-861-303-1702,New York,Mexico,246.47,Food
+483,Anna Johnson,user483@example.com,+1-633-850-1842,Dallas,India,476.53,Electronics
+484,Chris Johnson,user484@example.com,+1-697-960-1365,New York,Brazil,845.61,Food
+485,Sarah Brown,user485@example.com,+1-990-668-7925,San Jose,Canada,100.35,Electronics
+486,Anna Davis,user486@example.com,+1-423-869-7626,Dallas,Australia,498.78,Travel
+487,Chris Martinez,user487@example.com,+1-226-636-8096,San Antonio,Mexico,453.68,Food
+488,Chris Miller,user488@example.com,+1-320-754-8229,New York,Australia,922.85,Books
+489,Anna Smith,user489@example.com,+1-324-931-3031,San Antonio,Mexico,458.63,Food
+490,Mike Miller,user490@example.com,+1-135-137-2592,Phoenix,Mexico,36.34,Electronics
+491,Lisa Johnson,user491@example.com,+1-782-852-4619,Chicago,India,795.13,Food
+492,Sarah Miller,user492@example.com,+1-935-221-8409,Houston,Germany,695.01,Clothing
+493,Anna Davis,user493@example.com,+1-679-265-1705,San Antonio,Canada,330.79,Sports
+494,Sarah Martinez,user494@example.com,+1-507-401-7752,Los Angeles,Canada,777.82,Travel
+495,Jane Jones,user495@example.com,+1-893-124-8734,San Diego,France,984.07,Travel
+496,Sarah Williams,user496@example.com,+1-309-552-8130,Dallas,Canada,826.57,Electronics
+497,John Miller,user497@example.com,+1-213-735-5927,Dallas,Germany,12.11,Food
+498,John Brown,user498@example.com,+1-406-866-1522,San Antonio,Japan,698.47,Health
+499,Chris Johnson,user499@example.com,+1-219-398-6353,Houston,UK,324.52,Travel
+500,Anna Rodriguez,user500@example.com,+1-679-556-2096,Dallas,France,454.18,Books
+501,Lisa Garcia,user501@example.com,+1-401-917-2288,Phoenix,France,205.11,Travel
+502,Chris Miller,user502@example.com,+1-224-933-2458,San Antonio,Australia,725.04,Books
+503,Lisa Davis,user503@example.com,+1-156-538-3027,Chicago,Mexico,773.62,Food
+504,John Johnson,user504@example.com,+1-942-158-6818,Houston,Australia,24.14,Sports
+505,Mike Martinez,user505@example.com,+1-458-581-2405,Philadelphia,Australia,691.57,Clothing
+506,Sarah Davis,user506@example.com,+1-167-191-9940,Los Angeles,India,783.79,Books
+507,Anna Davis,user507@example.com,+1-535-629-4881,Houston,Brazil,628.87,Health
+508,Lisa Jones,user508@example.com,+1-875-342-1149,Houston,UK,916.81,Clothing
+509,Sarah Garcia,user509@example.com,+1-746-238-8984,San Antonio,Australia,475.91,Sports
+510,Sarah Martinez,user510@example.com,+1-862-276-1060,Phoenix,India,905.18,Food
+511,Lisa Miller,user511@example.com,+1-751-535-2934,Phoenix,Australia,885.84,Electronics
+512,Anna Garcia,user512@example.com,+1-150-367-5636,Philadelphia,Japan,600.67,Sports
+513,Anna Jones,user513@example.com,+1-661-724-4462,Phoenix,France,587.11,Books
+514,Lisa Davis,user514@example.com,+1-681-118-6875,New York,Brazil,529.82,Electronics
+515,Anna Jones,user515@example.com,+1-968-401-1888,New York,Germany,368.96,Clothing
+516,Alex Jones,user516@example.com,+1-567-364-5707,Los Angeles,UK,837.29,Books
+517,Jane Martinez,user517@example.com,+1-923-858-2133,Houston,UK,689.58,Health
+518,John Davis,user518@example.com,+1-703-387-6434,Houston,Japan,962.6,Sports
+519,John Garcia,user519@example.com,+1-310-481-8548,Phoenix,Germany,34.15,Food
+520,Chris Garcia,user520@example.com,+1-225-597-3935,Houston,France,215.9,Sports
+521,Chris Garcia,user521@example.com,+1-363-437-3881,San Diego,India,850.71,Travel
+522,Lisa Martinez,user522@example.com,+1-209-153-9735,Philadelphia,Mexico,395.91,Sports
+523,Emma Jones,user523@example.com,+1-971-270-3910,Los Angeles,India,805.7,Electronics
+524,Sarah Garcia,user524@example.com,+1-159-441-2495,Philadelphia,Germany,820.65,Electronics
+525,Emma Jones,user525@example.com,+1-630-392-4836,San Diego,Australia,771.74,Sports
+526,Anna Miller,user526@example.com,+1-771-568-6317,Phoenix,Australia,877.54,Travel
+527,Mike Williams,user527@example.com,+1-541-134-8944,Phoenix,Germany,623.0,Electronics
+528,Chris Williams,user528@example.com,+1-387-875-8356,San Diego,Japan,508.55,Travel
+529,John Jones,user529@example.com,+1-685-971-2034,San Jose,UK,991.74,Health
+530,John Miller,user530@example.com,+1-350-734-2701,New York,USA,788.2,Travel
+531,Anna Smith,user531@example.com,+1-598-511-5613,San Diego,Mexico,576.89,Books
+532,Lisa Williams,user532@example.com,+1-914-368-6619,Los Angeles,India,311.4,Sports
+533,Mike Miller,user533@example.com,+1-783-461-2452,San Diego,France,572.67,Clothing
+534,Mike Williams,user534@example.com,+1-653-598-2723,San Jose,USA,192.08,Travel
+535,Chris Martinez,user535@example.com,+1-410-199-7085,San Antonio,Japan,869.47,Books
+536,John Jones,user536@example.com,+1-227-795-1957,Houston,USA,167.78,Food
+537,Mike Rodriguez,user537@example.com,+1-843-925-8838,Dallas,Japan,984.92,Travel
+538,Chris Brown,user538@example.com,+1-410-857-5965,Dallas,Brazil,145.51,Books
+539,Chris Miller,user539@example.com,+1-958-339-9749,Dallas,USA,220.1,Food
+540,Lisa Williams,user540@example.com,+1-410-155-3122,Houston,Australia,452.43,Clothing
+541,John Martinez,user541@example.com,+1-297-989-7064,Philadelphia,Canada,818.1,Health
+542,Emma Martinez,user542@example.com,+1-533-825-3514,San Antonio,India,77.41,Travel
+543,Anna Smith,user543@example.com,+1-689-151-5828,San Jose,India,674.24,Books
+544,Emma Garcia,user544@example.com,+1-517-856-2802,Chicago,Germany,186.45,Food
+545,John Garcia,user545@example.com,+1-931-376-5951,Houston,Germany,527.13,Clothing
+546,David Johnson,user546@example.com,+1-588-218-2390,San Jose,Canada,813.9,Health
+547,Anna Smith,user547@example.com,+1-286-272-3346,Dallas,Germany,488.94,Travel
+548,Alex Williams,user548@example.com,+1-254-994-7952,San Jose,UK,266.88,Sports
+549,Mike Davis,user549@example.com,+1-597-860-7555,San Antonio,Japan,132.03,Books
+550,Jane Smith,user550@example.com,+1-291-385-9757,Chicago,Mexico,394.82,Clothing
+551,Sarah Williams,user551@example.com,+1-485-322-4019,Phoenix,Japan,742.07,Electronics
+552,Lisa Garcia,user552@example.com,+1-832-797-1384,San Antonio,Canada,602.24,Health
+553,Emma Martinez,user553@example.com,+1-433-793-1735,San Jose,Japan,511.99,Books
+554,Chris Williams,user554@example.com,+1-821-328-7428,San Antonio,USA,112.26,Sports
+555,John Rodriguez,user555@example.com,+1-215-610-6830,Philadelphia,Mexico,634.48,Sports
+556,John Davis,user556@example.com,+1-339-639-2331,New York,France,539.06,Books
+557,Chris Rodriguez,user557@example.com,+1-116-668-6051,Phoenix,France,78.69,Electronics
+558,Chris Garcia,user558@example.com,+1-132-172-1356,San Jose,France,622.24,Books
+559,Anna Martinez,user559@example.com,+1-205-901-7124,Los Angeles,Mexico,438.68,Food
+560,Jane Miller,user560@example.com,+1-407-250-7160,San Diego,Australia,467.53,Health
+561,Chris Brown,user561@example.com,+1-778-210-5037,Chicago,USA,282.2,Travel
+562,Jane Johnson,user562@example.com,+1-692-100-7375,Chicago,France,677.57,Electronics
+563,Sarah Miller,user563@example.com,+1-152-448-4704,New York,Mexico,826.38,Clothing
+564,John Martinez,user564@example.com,+1-439-843-3951,Chicago,UK,877.19,Health
+565,Mike Davis,user565@example.com,+1-705-850-6394,Los Angeles,India,396.32,Electronics
+566,Lisa Rodriguez,user566@example.com,+1-319-412-5310,New York,Mexico,319.47,Electronics
+567,Anna Brown,user567@example.com,+1-131-877-4522,San Diego,Japan,798.31,Electronics
+568,Alex Brown,user568@example.com,+1-526-968-8221,San Jose,France,370.69,Clothing
+569,David Rodriguez,user569@example.com,+1-337-552-5307,Dallas,UK,410.33,Food
+570,Alex Davis,user570@example.com,+1-649-698-7065,San Jose,Japan,713.92,Sports
+571,Sarah Jones,user571@example.com,+1-464-944-6430,Houston,Brazil,343.28,Clothing
+572,John Rodriguez,user572@example.com,+1-991-119-9859,Chicago,France,387.25,Health
+573,Lisa Garcia,user573@example.com,+1-158-938-2241,Phoenix,India,912.92,Books
+574,Emma Davis,user574@example.com,+1-542-571-5873,Philadelphia,Mexico,291.34,Electronics
+575,Anna Smith,user575@example.com,+1-744-476-1868,Phoenix,Japan,579.5,Clothing
+576,Chris Johnson,user576@example.com,+1-927-342-5728,New York,India,304.71,Health
+577,Lisa Rodriguez,user577@example.com,+1-999-157-3736,Chicago,USA,984.85,Travel
+578,Anna Martinez,user578@example.com,+1-397-601-1323,Phoenix,Australia,933.06,Travel
+579,John Williams,user579@example.com,+1-857-341-3311,San Antonio,Brazil,518.02,Food
+580,Chris Williams,user580@example.com,+1-697-295-1770,San Antonio,UK,798.77,Food
+581,Anna Rodriguez,user581@example.com,+1-677-377-1227,San Jose,Mexico,281.97,Books
+582,John Miller,user582@example.com,+1-913-894-9406,Philadelphia,Canada,379.39,Food
+583,Jane Garcia,user583@example.com,+1-715-351-2055,San Diego,Canada,228.43,Travel
+584,Sarah Garcia,user584@example.com,+1-982-650-3447,Dallas,Brazil,43.35,Clothing
+585,Emma Rodriguez,user585@example.com,+1-395-839-8104,Houston,Germany,738.97,Clothing
+586,Sarah Smith,user586@example.com,+1-542-886-9006,New York,Japan,667.3,Books
+587,Mike Jones,user587@example.com,+1-730-349-6869,Dallas,Canada,345.67,Sports
+588,John Garcia,user588@example.com,+1-856-136-8226,Phoenix,Mexico,654.79,Electronics
+589,Emma Rodriguez,user589@example.com,+1-411-344-7414,Los Angeles,Canada,929.52,Electronics
+590,Anna Garcia,user590@example.com,+1-440-414-7156,Houston,Japan,71.19,Books
+591,David Rodriguez,user591@example.com,+1-170-328-9183,New York,Brazil,868.7,Sports
+592,Sarah Davis,user592@example.com,+1-608-592-6510,San Jose,Germany,241.15,Health
+593,Mike Johnson,user593@example.com,+1-371-457-4662,Chicago,Germany,287.39,Electronics
+594,Anna Williams,user594@example.com,+1-377-897-4134,San Antonio,Japan,54.37,Clothing
+595,John Brown,user595@example.com,+1-396-692-5079,Phoenix,Mexico,572.33,Electronics
+596,Lisa Martinez,user596@example.com,+1-421-518-7816,Houston,Canada,165.53,Travel
+597,Jane Miller,user597@example.com,+1-480-367-9548,San Diego,Brazil,683.74,Clothing
+598,Alex Jones,user598@example.com,+1-380-651-9459,Los Angeles,UK,209.1,Sports
+599,Alex Johnson,user599@example.com,+1-223-647-3053,Dallas,Brazil,457.25,Travel
+600,John Miller,user600@example.com,+1-933-970-9870,San Diego,Brazil,37.17,Travel
+601,Chris Miller,user601@example.com,+1-905-492-4928,New York,Germany,473.28,Clothing
+602,Alex Miller,user602@example.com,+1-116-911-4644,Philadelphia,Mexico,745.14,Travel
+603,Lisa Smith,user603@example.com,+1-676-108-6213,San Antonio,France,395.29,Health
+604,Mike Garcia,user604@example.com,+1-969-353-3928,San Antonio,Canada,443.1,Health
+605,Anna Martinez,user605@example.com,+1-231-410-2545,Philadelphia,Canada,505.42,Food
+606,John Garcia,user606@example.com,+1-601-628-4855,Houston,Mexico,621.99,Food
+607,Emma Jones,user607@example.com,+1-544-353-5861,Phoenix,Brazil,363.32,Sports
+608,Mike Rodriguez,user608@example.com,+1-536-832-8886,Philadelphia,France,899.06,Clothing
+609,Emma Jones,user609@example.com,+1-945-971-2251,Philadelphia,USA,797.8,Electronics
+610,Emma Johnson,user610@example.com,+1-552-845-8147,Dallas,UK,396.72,Travel
+611,Jane Jones,user611@example.com,+1-565-124-7041,Los Angeles,USA,160.64,Books
+612,Chris Davis,user612@example.com,+1-222-898-7351,Chicago,France,853.19,Sports
+613,Mike Jones,user613@example.com,+1-410-663-9036,Philadelphia,Mexico,714.97,Electronics
+614,Alex Davis,user614@example.com,+1-306-723-2674,New York,Mexico,621.44,Sports
+615,Jane Smith,user615@example.com,+1-841-524-5847,Phoenix,Japan,96.56,Health
+616,Chris Johnson,user616@example.com,+1-879-970-4061,Houston,Germany,794.54,Clothing
+617,Alex Jones,user617@example.com,+1-255-227-3199,San Jose,India,737.18,Food
+618,Jane Williams,user618@example.com,+1-432-375-1439,San Jose,Mexico,708.56,Clothing
+619,Chris Brown,user619@example.com,+1-616-553-1968,New York,UK,177.5,Travel
+620,Sarah Davis,user620@example.com,+1-421-593-4555,Dallas,UK,596.2,Health
+621,Sarah Miller,user621@example.com,+1-453-456-2599,San Diego,Mexico,626.71,Electronics
+622,Mike Rodriguez,user622@example.com,+1-924-807-8702,Los Angeles,UK,905.61,Electronics
+623,Emma Miller,user623@example.com,+1-666-333-6820,Philadelphia,India,37.96,Sports
+624,Mike Miller,user624@example.com,+1-571-754-1974,San Jose,Canada,571.0,Clothing
+625,Mike Williams,user625@example.com,+1-254-734-8725,Chicago,Germany,822.45,Travel
+626,David Smith,user626@example.com,+1-792-297-1494,Philadelphia,Canada,76.83,Health
+627,Chris Miller,user627@example.com,+1-867-837-6893,Dallas,USA,648.46,Health
+628,Jane Brown,user628@example.com,+1-480-650-5893,San Antonio,Mexico,818.25,Electronics
+629,Mike Williams,user629@example.com,+1-347-201-5631,New York,USA,677.03,Travel
+630,Lisa Johnson,user630@example.com,+1-542-555-2374,Philadelphia,India,518.62,Books
+631,Lisa Martinez,user631@example.com,+1-283-632-8581,Houston,UK,822.35,Clothing
+632,Emma Martinez,user632@example.com,+1-175-177-5109,New York,Mexico,795.46,Books
+633,David Brown,user633@example.com,+1-277-244-4470,Philadelphia,India,474.22,Travel
+634,Alex Rodriguez,user634@example.com,+1-847-700-9197,San Antonio,Germany,287.07,Food
+635,Alex Garcia,user635@example.com,+1-106-791-8599,Houston,Mexico,766.1,Sports
+636,Anna Miller,user636@example.com,+1-776-890-9774,Houston,UK,779.57,Books
+637,Emma Davis,user637@example.com,+1-602-833-4050,Chicago,Brazil,657.03,Clothing
+638,Mike Miller,user638@example.com,+1-976-183-5453,San Diego,Canada,855.8,Electronics
+639,David Davis,user639@example.com,+1-609-107-4989,San Diego,Germany,69.4,Books
+640,Jane Smith,user640@example.com,+1-709-119-7842,Phoenix,Australia,635.39,Travel
+641,Alex Garcia,user641@example.com,+1-383-320-9675,San Jose,France,63.57,Travel
+642,Jane Jones,user642@example.com,+1-773-925-5267,Dallas,France,463.2,Travel
+643,Jane Davis,user643@example.com,+1-884-297-9277,New York,France,413.23,Clothing
+644,Mike Jones,user644@example.com,+1-457-479-5717,Los Angeles,Australia,231.6,Travel
+645,Anna Miller,user645@example.com,+1-859-357-7073,San Jose,Mexico,335.15,Books
+646,Lisa Rodriguez,user646@example.com,+1-849-499-9134,San Jose,Japan,610.08,Health
+647,Lisa Davis,user647@example.com,+1-400-774-1547,San Diego,India,707.81,Books
+648,David Brown,user648@example.com,+1-614-844-8948,Los Angeles,Canada,348.9,Electronics
+649,David Brown,user649@example.com,+1-225-758-1674,Phoenix,Canada,648.28,Sports
+650,John Smith,user650@example.com,+1-132-750-1350,San Antonio,France,76.68,Electronics
+651,Jane Garcia,user651@example.com,+1-627-626-9618,Los Angeles,France,730.39,Food
+652,Emma Rodriguez,user652@example.com,+1-244-143-9044,New York,Mexico,508.64,Electronics
+653,Anna Johnson,user653@example.com,+1-558-537-7779,Los Angeles,UK,24.12,Electronics
+654,Mike Rodriguez,user654@example.com,+1-167-258-1731,San Jose,Germany,300.63,Sports
+655,Sarah Davis,user655@example.com,+1-846-520-9958,Chicago,Japan,277.28,Travel
+656,Alex Jones,user656@example.com,+1-917-596-3894,Dallas,Japan,737.05,Books
+657,Sarah Davis,user657@example.com,+1-423-332-5344,Phoenix,Mexico,831.57,Food
+658,Alex Brown,user658@example.com,+1-328-512-6450,San Antonio,India,144.48,Sports
+659,Mike Williams,user659@example.com,+1-260-578-9671,San Antonio,UK,569.99,Electronics
+660,John Williams,user660@example.com,+1-550-385-8477,Houston,USA,770.11,Books
+661,Lisa Brown,user661@example.com,+1-622-494-5373,Dallas,USA,232.91,Health
+662,Jane Johnson,user662@example.com,+1-490-665-8113,Houston,UK,227.8,Clothing
+663,David Jones,user663@example.com,+1-630-955-8738,San Jose,India,502.38,Travel
+664,John Brown,user664@example.com,+1-354-973-9070,New York,Mexico,536.33,Travel
+665,Lisa Jones,user665@example.com,+1-460-141-8319,San Antonio,France,210.45,Travel
+666,David Jones,user666@example.com,+1-989-563-5355,Philadelphia,Canada,412.6,Travel
+667,Lisa Brown,user667@example.com,+1-619-992-8247,Los Angeles,Germany,824.68,Clothing
+668,Alex Davis,user668@example.com,+1-570-575-6662,Los Angeles,France,374.81,Sports
+669,Lisa Rodriguez,user669@example.com,+1-878-644-1430,Philadelphia,UK,433.31,Travel
+670,Mike Miller,user670@example.com,+1-161-956-3999,San Antonio,Canada,959.7,Clothing
+671,John Davis,user671@example.com,+1-759-814-2481,Los Angeles,USA,533.32,Clothing
+672,David Jones,user672@example.com,+1-635-225-3182,Chicago,Canada,35.32,Electronics
+673,John Smith,user673@example.com,+1-255-397-6532,Los Angeles,Mexico,259.76,Sports
+674,Alex Williams,user674@example.com,+1-543-564-2093,Houston,Brazil,240.44,Travel
+675,Alex Jones,user675@example.com,+1-130-440-3113,New York,Mexico,301.7,Travel
+676,Sarah Davis,user676@example.com,+1-330-284-9867,Los Angeles,Brazil,134.29,Food
+677,Chris Miller,user677@example.com,+1-621-180-9766,Philadelphia,Germany,597.15,Food
+678,Anna Davis,user678@example.com,+1-273-623-9654,Chicago,India,506.5,Electronics
+679,John Rodriguez,user679@example.com,+1-202-211-1218,San Jose,France,631.25,Health
+680,David Miller,user680@example.com,+1-246-313-4636,Chicago,Brazil,240.87,Sports
+681,David Williams,user681@example.com,+1-262-112-5849,Philadelphia,Germany,890.77,Food
+682,Anna Garcia,user682@example.com,+1-182-688-3620,San Diego,India,982.75,Electronics
+683,Mike Davis,user683@example.com,+1-228-191-3652,Dallas,Canada,338.64,Travel
+684,Jane Williams,user684@example.com,+1-172-950-3977,New York,USA,175.25,Sports
+685,Mike Miller,user685@example.com,+1-768-983-8648,Houston,Germany,177.59,Food
+686,David Johnson,user686@example.com,+1-409-123-7347,San Diego,Brazil,541.44,Food
+687,Jane Johnson,user687@example.com,+1-810-435-1534,Houston,Canada,110.31,Sports
+688,Emma Smith,user688@example.com,+1-216-106-2480,San Diego,France,216.44,Books
+689,Lisa Brown,user689@example.com,+1-653-936-8589,San Diego,Mexico,290.3,Health
+690,Anna Davis,user690@example.com,+1-543-399-1968,Houston,Mexico,205.31,Books
+691,Chris Rodriguez,user691@example.com,+1-572-207-7179,New York,Australia,268.76,Health
+692,Chris Smith,user692@example.com,+1-499-601-4123,Los Angeles,Canada,519.67,Clothing
+693,Mike Williams,user693@example.com,+1-412-907-5359,Dallas,USA,357.15,Books
+694,Alex Johnson,user694@example.com,+1-848-382-5090,San Diego,Germany,340.45,Electronics
+695,Sarah Brown,user695@example.com,+1-396-604-2828,Philadelphia,Australia,116.74,Electronics
+696,Sarah Williams,user696@example.com,+1-887-328-4268,Phoenix,Brazil,328.27,Food
+697,Emma Davis,user697@example.com,+1-719-730-2940,Phoenix,Germany,447.97,Health
+698,John Smith,user698@example.com,+1-294-915-5581,Phoenix,France,862.77,Food
+699,Mike Martinez,user699@example.com,+1-421-232-1779,Houston,Japan,619.03,Sports
+700,Emma Williams,user700@example.com,+1-676-804-9969,Dallas,Brazil,253.66,Books
+701,John Williams,user701@example.com,+1-220-694-3555,New York,France,908.78,Clothing
+702,Emma Garcia,user702@example.com,+1-554-468-6557,San Diego,Germany,595.32,Electronics
+703,Chris Johnson,user703@example.com,+1-120-630-8373,Chicago,India,433.59,Travel
+704,Anna Martinez,user704@example.com,+1-930-339-5975,San Antonio,Germany,613.95,Books
+705,Sarah Davis,user705@example.com,+1-875-854-8121,New York,USA,90.46,Health
+706,Chris Smith,user706@example.com,+1-678-415-8371,Philadelphia,France,871.46,Clothing
+707,Chris Johnson,user707@example.com,+1-292-755-8279,Dallas,Brazil,800.91,Clothing
+708,David Johnson,user708@example.com,+1-308-703-6830,Houston,USA,623.74,Books
+709,Chris Jones,user709@example.com,+1-474-993-1260,Phoenix,UK,501.2,Sports
+710,Mike Jones,user710@example.com,+1-610-459-7531,New York,UK,274.59,Sports
+711,John Garcia,user711@example.com,+1-231-297-5078,Chicago,Mexico,728.18,Books
+712,Emma Brown,user712@example.com,+1-396-724-4966,San Jose,Japan,133.26,Electronics
+713,Lisa Martinez,user713@example.com,+1-505-470-3671,Phoenix,Mexico,951.28,Food
+714,David Rodriguez,user714@example.com,+1-608-747-9270,San Diego,India,623.94,Books
+715,Jane Martinez,user715@example.com,+1-398-422-3478,San Diego,Canada,608.96,Clothing
+716,Lisa Smith,user716@example.com,+1-924-859-8051,Los Angeles,India,554.51,Health
+717,Jane Jones,user717@example.com,+1-688-467-7508,Chicago,Mexico,119.95,Health
+718,Mike Garcia,user718@example.com,+1-386-772-7707,San Antonio,France,913.76,Travel
+719,Sarah Brown,user719@example.com,+1-931-287-2587,Los Angeles,USA,324.99,Clothing
+720,Chris Williams,user720@example.com,+1-697-983-7751,San Diego,Germany,187.12,Travel
+721,Alex Johnson,user721@example.com,+1-847-699-9129,Los Angeles,UK,540.66,Sports
+722,John Rodriguez,user722@example.com,+1-730-304-9034,New York,UK,724.78,Health
+723,Mike Jones,user723@example.com,+1-656-230-2786,San Antonio,USA,263.42,Travel
+724,Chris Smith,user724@example.com,+1-717-215-9003,Philadelphia,France,573.98,Travel
+725,Chris Williams,user725@example.com,+1-365-540-1641,San Antonio,France,68.81,Travel
+726,David Johnson,user726@example.com,+1-338-176-2320,San Diego,Brazil,224.73,Food
+727,Lisa Garcia,user727@example.com,+1-519-928-4017,San Antonio,Brazil,328.13,Travel
+728,David Smith,user728@example.com,+1-637-132-9462,Phoenix,Mexico,361.55,Sports
+729,Mike Martinez,user729@example.com,+1-580-154-7126,New York,Mexico,756.79,Clothing
+730,Emma Miller,user730@example.com,+1-395-268-8139,San Antonio,India,954.18,Clothing
+731,Sarah Martinez,user731@example.com,+1-967-606-8875,Phoenix,UK,41.49,Travel
+732,Alex Miller,user732@example.com,+1-859-305-2446,New York,Brazil,760.71,Sports
+733,Emma Smith,user733@example.com,+1-447-131-4399,San Antonio,France,546.29,Sports
+734,Mike Davis,user734@example.com,+1-433-314-5398,San Diego,Japan,694.14,Health
+735,John Miller,user735@example.com,+1-357-160-4304,Philadelphia,Brazil,553.72,Sports
+736,Sarah Johnson,user736@example.com,+1-908-618-3844,Dallas,Australia,238.39,Travel
+737,Anna Martinez,user737@example.com,+1-163-360-2478,San Diego,Brazil,318.95,Health
+738,David Rodriguez,user738@example.com,+1-508-900-9566,Chicago,France,91.63,Electronics
+739,Lisa Garcia,user739@example.com,+1-796-383-6726,New York,France,778.86,Electronics
+740,Alex Smith,user740@example.com,+1-553-122-6388,Phoenix,Japan,706.58,Books
+741,David Martinez,user741@example.com,+1-465-243-1837,San Jose,India,774.4,Books
+742,Mike Smith,user742@example.com,+1-191-519-5547,Houston,Australia,928.72,Food
+743,Sarah Smith,user743@example.com,+1-216-978-3225,Chicago,Mexico,851.97,Electronics
+744,Anna Johnson,user744@example.com,+1-203-472-4331,San Diego,Japan,698.4,Sports
+745,Alex Williams,user745@example.com,+1-775-120-2168,Phoenix,Australia,356.6,Clothing
+746,Jane Johnson,user746@example.com,+1-752-821-7157,Phoenix,Canada,886.68,Travel
+747,Emma Williams,user747@example.com,+1-561-129-2249,Houston,Japan,120.8,Clothing
+748,Lisa Davis,user748@example.com,+1-946-287-4187,Houston,USA,583.28,Electronics
+749,Chris Smith,user749@example.com,+1-397-981-8307,San Diego,Mexico,836.89,Electronics
+750,Mike Davis,user750@example.com,+1-682-252-9408,San Antonio,Brazil,748.24,Clothing
+751,Alex Rodriguez,user751@example.com,+1-385-793-5262,Los Angeles,Mexico,912.61,Sports
+752,Lisa Johnson,user752@example.com,+1-617-366-9932,Philadelphia,Japan,300.77,Sports
+753,Emma Rodriguez,user753@example.com,+1-340-772-1535,Chicago,Brazil,44.87,Books
+754,David Williams,user754@example.com,+1-552-887-9841,Los Angeles,Brazil,705.95,Books
+755,Chris Davis,user755@example.com,+1-314-701-9890,San Jose,India,608.8,Travel
+756,Lisa Brown,user756@example.com,+1-178-334-4178,Phoenix,France,876.25,Food
+757,David Davis,user757@example.com,+1-869-149-8320,New York,France,632.92,Books
+758,Jane Rodriguez,user758@example.com,+1-424-952-7726,San Antonio,India,875.02,Electronics
+759,Chris Martinez,user759@example.com,+1-386-970-9920,San Diego,UK,42.61,Sports
+760,Jane Williams,user760@example.com,+1-491-688-5673,Houston,UK,450.01,Books
+761,David Smith,user761@example.com,+1-518-480-7883,New York,UK,340.95,Sports
+762,Anna Miller,user762@example.com,+1-391-859-3744,New York,Japan,982.58,Electronics
+763,Lisa Miller,user763@example.com,+1-802-750-5962,Dallas,USA,922.86,Electronics
+764,Jane Miller,user764@example.com,+1-785-344-2498,Chicago,Canada,754.66,Sports
+765,Anna Williams,user765@example.com,+1-250-289-8890,San Diego,Brazil,622.92,Travel
+766,Emma Garcia,user766@example.com,+1-336-819-2972,Chicago,Brazil,39.58,Health
+767,Sarah Johnson,user767@example.com,+1-227-729-4764,Phoenix,UK,600.3,Books
+768,Alex Jones,user768@example.com,+1-527-427-1359,Dallas,Brazil,871.16,Clothing
+769,Jane Garcia,user769@example.com,+1-392-103-7784,Houston,Canada,768.12,Food
+770,John Williams,user770@example.com,+1-851-421-5994,Phoenix,Japan,742.47,Electronics
+771,Anna Miller,user771@example.com,+1-258-781-6996,San Jose,France,585.69,Books
+772,Jane Garcia,user772@example.com,+1-559-337-8516,Chicago,Australia,937.06,Travel
+773,Anna Smith,user773@example.com,+1-793-855-8238,San Jose,France,819.64,Food
+774,David Garcia,user774@example.com,+1-528-510-9120,Philadelphia,Mexico,779.9,Electronics
+775,Alex Davis,user775@example.com,+1-774-238-6836,New York,India,201.36,Health
+776,Alex Williams,user776@example.com,+1-970-806-3423,Philadelphia,Germany,917.71,Sports
+777,Mike Garcia,user777@example.com,+1-859-620-1644,Dallas,Brazil,818.37,Travel
+778,Sarah Rodriguez,user778@example.com,+1-762-185-4038,Philadelphia,Japan,620.23,Travel
+779,John Jones,user779@example.com,+1-221-314-7142,Dallas,Australia,297.28,Electronics
+780,Emma Rodriguez,user780@example.com,+1-971-309-9035,Phoenix,Japan,780.4,Food
+781,Alex Smith,user781@example.com,+1-947-998-6247,New York,USA,514.33,Food
+782,Mike Jones,user782@example.com,+1-346-486-1916,San Antonio,UK,444.84,Food
+783,Chris Johnson,user783@example.com,+1-546-341-9745,San Diego,UK,296.25,Health
+784,Sarah Davis,user784@example.com,+1-828-577-7900,New York,India,281.74,Health
+785,Chris Johnson,user785@example.com,+1-847-111-3141,Philadelphia,USA,213.42,Health
+786,Mike Rodriguez,user786@example.com,+1-159-324-1980,New York,USA,877.88,Travel
+787,David Johnson,user787@example.com,+1-454-933-9948,San Diego,Brazil,724.07,Electronics
+788,John Johnson,user788@example.com,+1-312-168-6263,Los Angeles,Canada,304.67,Food
+789,Sarah Garcia,user789@example.com,+1-209-509-5155,San Jose,Japan,399.93,Clothing
+790,Chris Martinez,user790@example.com,+1-118-904-9595,Dallas,Australia,540.74,Travel
+791,Lisa Johnson,user791@example.com,+1-266-424-4630,Los Angeles,Canada,476.67,Electronics
+792,Alex Smith,user792@example.com,+1-573-390-5762,New York,France,881.91,Food
+793,Mike Johnson,user793@example.com,+1-996-781-6659,San Jose,Australia,598.23,Sports
+794,Mike Miller,user794@example.com,+1-709-681-8546,Los Angeles,India,109.89,Books
+795,Chris Smith,user795@example.com,+1-246-298-3581,San Antonio,France,36.95,Books
+796,Anna Jones,user796@example.com,+1-690-629-3163,Houston,Brazil,829.97,Electronics
+797,Sarah Davis,user797@example.com,+1-506-247-7464,Chicago,Brazil,518.35,Clothing
+798,Jane Jones,user798@example.com,+1-985-645-9131,San Jose,Brazil,326.62,Electronics
+799,David Jones,user799@example.com,+1-950-674-2335,San Antonio,Canada,511.5,Sports
+800,John Smith,user800@example.com,+1-652-875-8335,Phoenix,Canada,605.94,Books
+801,Mike Martinez,user801@example.com,+1-230-362-3940,Houston,Germany,617.44,Food
+802,Alex Martinez,user802@example.com,+1-738-100-1528,Philadelphia,Brazil,371.05,Health
+803,Sarah Smith,user803@example.com,+1-317-717-5673,Philadelphia,Australia,97.92,Health
+804,Chris Miller,user804@example.com,+1-488-402-5585,New York,India,733.31,Clothing
+805,David Rodriguez,user805@example.com,+1-314-470-7128,Houston,Canada,399.22,Travel
+806,Alex Garcia,user806@example.com,+1-638-329-7499,Houston,Canada,888.27,Food
+807,Emma Jones,user807@example.com,+1-301-306-5023,San Diego,France,105.17,Electronics
+808,Anna Garcia,user808@example.com,+1-669-592-6239,Phoenix,Mexico,627.83,Food
+809,Jane Williams,user809@example.com,+1-196-998-4675,Phoenix,Canada,320.83,Sports
+810,Anna Brown,user810@example.com,+1-530-371-9856,New York,Mexico,244.99,Books
+811,Emma Rodriguez,user811@example.com,+1-317-697-3340,Chicago,Japan,746.69,Food
+812,Sarah Johnson,user812@example.com,+1-703-315-5554,New York,USA,503.55,Books
+813,Emma Johnson,user813@example.com,+1-860-667-9998,San Diego,USA,425.17,Travel
+814,Anna Martinez,user814@example.com,+1-210-473-7893,Chicago,India,429.14,Books
+815,David Williams,user815@example.com,+1-887-488-9140,Dallas,Brazil,384.73,Books
+816,Mike Smith,user816@example.com,+1-803-155-5243,New York,Brazil,747.37,Travel
+817,Lisa Garcia,user817@example.com,+1-551-903-5909,Phoenix,Mexico,556.77,Books
+818,Alex Davis,user818@example.com,+1-691-667-4602,Chicago,Germany,692.82,Electronics
+819,Alex Brown,user819@example.com,+1-498-771-3854,San Jose,Japan,428.32,Health
+820,Sarah Davis,user820@example.com,+1-854-929-5102,San Antonio,Japan,623.54,Clothing
+821,Jane Jones,user821@example.com,+1-630-620-3259,San Antonio,Japan,89.42,Health
+822,Chris Smith,user822@example.com,+1-434-504-1770,San Antonio,Canada,943.29,Food
+823,Emma Johnson,user823@example.com,+1-573-959-2296,Phoenix,Brazil,916.35,Sports
+824,Emma Davis,user824@example.com,+1-641-984-2177,Dallas,Japan,891.61,Health
+825,Jane Rodriguez,user825@example.com,+1-639-414-3240,San Antonio,USA,109.13,Books
+826,Alex Martinez,user826@example.com,+1-606-829-4668,Dallas,France,743.38,Electronics
+827,Sarah Miller,user827@example.com,+1-782-972-4575,New York,USA,806.36,Health
+828,Alex Miller,user828@example.com,+1-311-742-6038,Phoenix,USA,131.73,Clothing
+829,Mike Miller,user829@example.com,+1-650-963-6057,Phoenix,France,613.57,Health
+830,Sarah Rodriguez,user830@example.com,+1-787-822-9535,San Jose,Canada,19.36,Books
+831,Sarah Miller,user831@example.com,+1-336-984-8419,Philadelphia,USA,659.0,Books
+832,John Brown,user832@example.com,+1-900-131-7538,Philadelphia,UK,563.73,Sports
+833,Emma Williams,user833@example.com,+1-342-904-8123,Los Angeles,Mexico,32.53,Food
+834,Anna Davis,user834@example.com,+1-815-611-5698,Chicago,UK,391.95,Books
+835,Lisa Smith,user835@example.com,+1-264-980-9664,Los Angeles,USA,311.9,Sports
+836,Jane Davis,user836@example.com,+1-837-885-8945,Philadelphia,Brazil,356.05,Sports
+837,Lisa Garcia,user837@example.com,+1-765-492-8336,Philadelphia,Canada,221.28,Sports
+838,Alex Garcia,user838@example.com,+1-212-532-2554,San Antonio,Australia,894.43,Health
+839,Emma Garcia,user839@example.com,+1-376-837-4677,Philadelphia,Australia,662.59,Books
+840,David Miller,user840@example.com,+1-697-526-2357,Chicago,France,150.8,Clothing
+841,Jane Garcia,user841@example.com,+1-118-946-8938,Houston,Brazil,878.28,Food
+842,Jane Johnson,user842@example.com,+1-604-285-6037,Houston,Japan,750.38,Sports
+843,Alex Martinez,user843@example.com,+1-799-208-2741,New York,Germany,640.59,Electronics
+844,Sarah Davis,user844@example.com,+1-295-259-6739,San Jose,Mexico,200.32,Electronics
+845,John Martinez,user845@example.com,+1-885-663-8542,San Jose,France,561.09,Books
+846,John Davis,user846@example.com,+1-384-902-9684,San Diego,Germany,306.75,Food
+847,Mike Miller,user847@example.com,+1-455-972-6607,San Antonio,Australia,836.25,Travel
+848,Anna Garcia,user848@example.com,+1-858-646-6999,Houston,Australia,434.38,Travel
+849,Alex Brown,user849@example.com,+1-971-364-7932,Phoenix,Australia,175.88,Travel
+850,David Johnson,user850@example.com,+1-759-306-1677,New York,Brazil,433.14,Travel
+851,Lisa Johnson,user851@example.com,+1-780-462-8323,San Antonio,France,693.76,Health
+852,Anna Miller,user852@example.com,+1-582-299-2959,San Diego,Mexico,37.61,Clothing
+853,David Brown,user853@example.com,+1-832-443-6122,Philadelphia,UK,634.25,Food
+854,Emma Johnson,user854@example.com,+1-405-317-6186,Chicago,Australia,32.7,Food
+855,Jane Williams,user855@example.com,+1-167-269-7881,Los Angeles,USA,203.38,Travel
+856,Lisa Jones,user856@example.com,+1-240-815-5401,San Diego,Japan,656.99,Electronics
+857,John Jones,user857@example.com,+1-481-261-2900,Philadelphia,UK,175.84,Sports
+858,John Jones,user858@example.com,+1-776-945-5706,Los Angeles,UK,609.68,Clothing
+859,John Jones,user859@example.com,+1-259-460-4492,Chicago,Brazil,323.82,Clothing
+860,Mike Martinez,user860@example.com,+1-807-760-5980,Houston,Canada,553.36,Health
+861,David Davis,user861@example.com,+1-926-501-2178,Houston,Mexico,199.85,Sports
+862,Anna Miller,user862@example.com,+1-163-480-3708,Phoenix,India,281.32,Electronics
+863,Anna Johnson,user863@example.com,+1-913-668-8568,New York,Germany,736.48,Health
+864,Anna Martinez,user864@example.com,+1-910-638-1879,Dallas,India,771.27,Food
+865,John Garcia,user865@example.com,+1-489-390-9681,Phoenix,USA,70.0,Food
+866,Emma Johnson,user866@example.com,+1-919-862-9443,San Antonio,India,969.77,Electronics
+867,Chris Williams,user867@example.com,+1-331-329-4111,Philadelphia,France,612.7,Electronics
+868,Emma Garcia,user868@example.com,+1-311-520-9198,San Diego,Canada,528.43,Health
+869,Chris Williams,user869@example.com,+1-540-639-1835,New York,Germany,960.91,Sports
+870,Emma Martinez,user870@example.com,+1-314-487-2992,Los Angeles,Canada,568.42,Electronics
+871,Anna Miller,user871@example.com,+1-886-755-9630,Dallas,Canada,972.02,Electronics
+872,Mike Jones,user872@example.com,+1-737-309-5063,New York,Mexico,685.65,Books
+873,Anna Davis,user873@example.com,+1-618-853-6717,Houston,Canada,187.07,Food
+874,Emma Rodriguez,user874@example.com,+1-532-149-2671,New York,Canada,650.99,Sports
+875,Mike Martinez,user875@example.com,+1-190-635-6937,Houston,Brazil,898.91,Food
+876,Alex Brown,user876@example.com,+1-918-920-2627,Los Angeles,Brazil,892.86,Electronics
+877,Mike Johnson,user877@example.com,+1-540-885-7716,Phoenix,India,869.06,Sports
+878,Chris Miller,user878@example.com,+1-677-308-2336,Philadelphia,Australia,988.05,Electronics
+879,Emma Garcia,user879@example.com,+1-979-410-9434,Phoenix,Canada,743.84,Books
+880,Lisa Martinez,user880@example.com,+1-726-104-2002,San Antonio,Brazil,324.79,Food
+881,Alex Davis,user881@example.com,+1-617-216-5305,San Antonio,Brazil,720.29,Sports
+882,Sarah Rodriguez,user882@example.com,+1-354-293-3203,San Diego,Germany,451.95,Sports
+883,Sarah Jones,user883@example.com,+1-289-904-8507,San Diego,USA,399.1,Books
+884,Lisa Garcia,user884@example.com,+1-594-946-3333,Los Angeles,France,346.27,Clothing
+885,John Williams,user885@example.com,+1-247-157-7148,Phoenix,Mexico,377.68,Electronics
+886,John Smith,user886@example.com,+1-929-597-7924,Dallas,Germany,747.16,Health
+887,John Garcia,user887@example.com,+1-646-563-9854,San Antonio,Mexico,965.79,Clothing
+888,Alex Martinez,user888@example.com,+1-542-418-1430,New York,France,683.35,Travel
+889,John Jones,user889@example.com,+1-944-594-4933,Houston,Brazil,604.66,Sports
+890,Lisa Garcia,user890@example.com,+1-699-548-2378,San Diego,Canada,743.46,Books
+891,Chris Williams,user891@example.com,+1-592-487-3703,San Diego,Germany,404.05,Clothing
+892,Jane Williams,user892@example.com,+1-876-723-3133,San Diego,France,330.74,Food
+893,Lisa Jones,user893@example.com,+1-615-719-9864,Chicago,Japan,248.0,Books
+894,Mike Garcia,user894@example.com,+1-977-838-1370,Chicago,Canada,333.1,Travel
+895,Emma Williams,user895@example.com,+1-319-493-2720,San Antonio,USA,848.45,Health
+896,Lisa Johnson,user896@example.com,+1-238-808-6008,Houston,Mexico,480.59,Books
+897,Sarah Jones,user897@example.com,+1-416-902-2495,Philadelphia,Brazil,493.46,Clothing
+898,Sarah Rodriguez,user898@example.com,+1-384-917-2503,Houston,Germany,725.9,Health
+899,John Garcia,user899@example.com,+1-766-826-2748,Houston,Mexico,230.7,Travel
+900,Lisa Williams,user900@example.com,+1-345-294-3417,Houston,Canada,690.58,Electronics
+901,John Martinez,user901@example.com,+1-471-576-1451,Los Angeles,Canada,445.68,Food
+902,Chris Jones,user902@example.com,+1-323-620-1512,Philadelphia,Mexico,925.29,Health
+903,David Garcia,user903@example.com,+1-747-349-1479,San Jose,Japan,605.98,Health
+904,Jane Jones,user904@example.com,+1-496-279-4654,Philadelphia,Mexico,320.02,Electronics
+905,Alex Jones,user905@example.com,+1-106-868-4243,Houston,Germany,251.96,Sports
+906,Lisa Davis,user906@example.com,+1-471-715-1777,San Antonio,France,239.82,Travel
+907,Sarah Garcia,user907@example.com,+1-548-746-2678,Los Angeles,Australia,74.05,Health
+908,Emma Smith,user908@example.com,+1-236-925-2341,Houston,Brazil,836.45,Electronics
+909,John Williams,user909@example.com,+1-507-697-4033,Los Angeles,Brazil,744.34,Sports
+910,Emma Garcia,user910@example.com,+1-181-438-8696,San Jose,Brazil,407.64,Clothing
+911,David Johnson,user911@example.com,+1-597-456-7020,San Antonio,Mexico,75.25,Books
+912,Alex Smith,user912@example.com,+1-993-212-7573,Dallas,France,527.0,Books
+913,Sarah Garcia,user913@example.com,+1-347-832-8708,Los Angeles,UK,641.8,Health
+914,Mike Smith,user914@example.com,+1-833-179-5500,New York,Mexico,214.49,Electronics
+915,David Martinez,user915@example.com,+1-642-565-6250,Philadelphia,Mexico,723.89,Electronics
+916,Alex Garcia,user916@example.com,+1-567-239-9648,Houston,UK,570.6,Books
+917,Emma Rodriguez,user917@example.com,+1-917-482-6177,Phoenix,France,363.77,Sports
+918,Alex Williams,user918@example.com,+1-878-227-4486,Phoenix,Australia,785.6,Food
+919,Anna Davis,user919@example.com,+1-428-522-4842,San Diego,Canada,73.64,Food
+920,Alex Rodriguez,user920@example.com,+1-830-339-7803,Chicago,Japan,352.2,Travel
+921,David Smith,user921@example.com,+1-898-530-1129,New York,Australia,596.75,Travel
+922,Jane Garcia,user922@example.com,+1-151-601-1224,Phoenix,India,309.15,Electronics
+923,Lisa Smith,user923@example.com,+1-456-718-2995,San Antonio,Brazil,51.43,Books
+924,David Miller,user924@example.com,+1-445-733-2589,San Jose,Brazil,409.68,Electronics
+925,Mike Garcia,user925@example.com,+1-433-723-7996,San Diego,USA,670.65,Food
+926,John Johnson,user926@example.com,+1-906-863-2525,Dallas,France,724.32,Food
+927,Lisa Williams,user927@example.com,+1-268-397-1032,Houston,Brazil,470.78,Electronics
+928,Mike Rodriguez,user928@example.com,+1-951-844-4608,Chicago,Canada,334.71,Sports
+929,Anna Davis,user929@example.com,+1-590-380-6472,Philadelphia,India,938.54,Travel
+930,Jane Jones,user930@example.com,+1-275-210-5683,New York,UK,912.35,Clothing
+931,Emma Garcia,user931@example.com,+1-121-125-6732,Dallas,Germany,981.47,Food
+932,John Brown,user932@example.com,+1-708-592-8387,Philadelphia,India,960.19,Clothing
+933,Anna Garcia,user933@example.com,+1-227-766-1247,San Diego,India,967.45,Sports
+934,David Martinez,user934@example.com,+1-603-992-2133,Chicago,Japan,719.14,Food
+935,Chris Miller,user935@example.com,+1-784-780-7295,Phoenix,Australia,903.25,Travel
+936,Chris Johnson,user936@example.com,+1-163-532-8418,Houston,Brazil,626.53,Health
+937,Anna Williams,user937@example.com,+1-267-531-8037,San Diego,India,387.55,Sports
+938,David Garcia,user938@example.com,+1-334-340-5062,New York,Brazil,294.37,Travel
+939,Chris Brown,user939@example.com,+1-437-674-6354,San Diego,USA,101.01,Books
+940,John Davis,user940@example.com,+1-876-981-8954,Dallas,Australia,839.89,Electronics
+941,Jane Williams,user941@example.com,+1-812-554-8767,Philadelphia,Canada,449.98,Travel
+942,Lisa Miller,user942@example.com,+1-507-546-7930,Chicago,Japan,12.91,Travel
+943,Jane Martinez,user943@example.com,+1-652-748-4299,New York,Australia,831.25,Electronics
+944,Lisa Jones,user944@example.com,+1-688-164-4739,San Jose,UK,885.78,Clothing
+945,Lisa Johnson,user945@example.com,+1-326-125-1773,Los Angeles,Australia,744.92,Electronics
+946,David Johnson,user946@example.com,+1-124-434-6316,New York,Japan,166.73,Books
+947,Sarah Davis,user947@example.com,+1-436-401-8961,Chicago,France,575.32,Electronics
+948,Anna Jones,user948@example.com,+1-689-441-2224,San Jose,USA,894.04,Clothing
+949,Anna Davis,user949@example.com,+1-361-810-4534,Philadelphia,Australia,506.29,Books
+950,Mike Johnson,user950@example.com,+1-232-658-2631,Houston,Australia,862.55,Health
+951,Chris Brown,user951@example.com,+1-894-772-1299,Phoenix,USA,217.32,Electronics
+952,Chris Davis,user952@example.com,+1-898-217-1095,New York,France,873.62,Books
+953,Lisa Rodriguez,user953@example.com,+1-636-291-5517,Dallas,Japan,974.77,Books
+954,Chris Johnson,user954@example.com,+1-831-184-2607,Houston,Japan,137.87,Clothing
+955,Chris Jones,user955@example.com,+1-949-733-9680,San Diego,Brazil,323.97,Books
+956,Mike Smith,user956@example.com,+1-133-103-8336,Los Angeles,Brazil,20.62,Travel
+957,David Miller,user957@example.com,+1-324-980-1685,Houston,USA,896.91,Clothing
+958,Chris Garcia,user958@example.com,+1-188-472-6952,Dallas,France,633.37,Travel
+959,Jane Brown,user959@example.com,+1-768-843-2662,Los Angeles,Canada,532.97,Food
+960,Chris Miller,user960@example.com,+1-783-898-7480,New York,Australia,938.52,Clothing
+961,David Smith,user961@example.com,+1-323-496-5036,San Jose,Australia,958.94,Food
+962,David Smith,user962@example.com,+1-578-255-8866,Phoenix,USA,582.49,Sports
+963,Jane Miller,user963@example.com,+1-411-926-1833,Chicago,Australia,455.03,Health
+964,Chris Miller,user964@example.com,+1-394-625-4322,Houston,France,453.25,Electronics
+965,Lisa Garcia,user965@example.com,+1-161-348-2349,New York,India,872.01,Travel
+966,Sarah Miller,user966@example.com,+1-364-149-6426,Philadelphia,Brazil,221.69,Clothing
+967,John Rodriguez,user967@example.com,+1-307-942-9733,Chicago,Japan,349.1,Clothing
+968,Jane Rodriguez,user968@example.com,+1-513-556-2501,San Diego,Germany,559.52,Books
+969,John Williams,user969@example.com,+1-775-857-4475,Phoenix,Brazil,73.51,Sports
+970,Alex Davis,user970@example.com,+1-922-250-5076,San Diego,France,474.98,Health
+971,Emma Brown,user971@example.com,+1-316-436-9119,San Jose,Australia,465.93,Travel
+972,Emma Miller,user972@example.com,+1-613-620-2512,Chicago,France,418.41,Food
+973,Lisa Garcia,user973@example.com,+1-429-364-9122,Philadelphia,Australia,777.42,Food
+974,Lisa Rodriguez,user974@example.com,+1-590-713-9858,Houston,France,368.49,Electronics
+975,David Williams,user975@example.com,+1-732-914-9697,San Diego,France,374.27,Travel
+976,David Garcia,user976@example.com,+1-503-641-9749,Philadelphia,India,53.47,Electronics
+977,Sarah Garcia,user977@example.com,+1-125-187-5580,Houston,USA,203.83,Electronics
+978,Chris Johnson,user978@example.com,+1-186-746-8982,Phoenix,Germany,663.2,Food
+979,Sarah Rodriguez,user979@example.com,+1-818-521-1896,Chicago,USA,34.1,Food
+980,Anna Miller,user980@example.com,+1-172-112-6308,San Antonio,UK,113.18,Travel
+981,Alex Johnson,user981@example.com,+1-650-106-7395,Philadelphia,France,594.6,Health
+982,Jane Jones,user982@example.com,+1-627-844-8575,Los Angeles,Mexico,572.57,Health
+983,Mike Davis,user983@example.com,+1-875-288-3581,Dallas,UK,313.94,Sports
+984,Mike Garcia,user984@example.com,+1-550-536-2864,San Diego,UK,245.89,Health
+985,Chris Davis,user985@example.com,+1-569-737-5816,San Diego,Mexico,269.07,Electronics
+986,Lisa Garcia,user986@example.com,+1-607-112-5584,San Antonio,Mexico,850.63,Sports
+987,Emma Jones,user987@example.com,+1-810-851-3461,Chicago,UK,876.4,Books
+988,Sarah Jones,user988@example.com,+1-222-377-8175,Houston,Germany,59.59,Electronics
+989,Lisa Garcia,user989@example.com,+1-298-522-6137,San Jose,Japan,155.3,Electronics
+990,Emma Davis,user990@example.com,+1-225-236-3668,San Diego,UK,852.28,Electronics
+991,David Davis,user991@example.com,+1-892-290-9770,San Antonio,Germany,120.68,Sports
+992,Chris Brown,user992@example.com,+1-803-611-7225,Chicago,USA,788.99,Travel
+993,Sarah Smith,user993@example.com,+1-243-785-2653,Dallas,Australia,874.07,Health
+994,Mike Jones,user994@example.com,+1-851-248-3744,Phoenix,India,461.93,Books
+995,Chris Martinez,user995@example.com,+1-890-858-3862,San Diego,India,182.94,Clothing
+996,Alex Davis,user996@example.com,+1-533-751-7571,San Diego,Mexico,829.23,Clothing
+997,Chris Johnson,user997@example.com,+1-637-938-9133,San Jose,UK,204.42,Books
+998,David Rodriguez,user998@example.com,+1-357-609-5045,Los Angeles,Germany,999.31,Sports
+999,Lisa Miller,user999@example.com,+1-837-577-7524,Houston,Japan,546.39,Electronics
+1000,Anna Brown,user1000@example.com,+1-808-471-9859,Dallas,Germany,182.35,Travel
+1001,Chris Martinez,user1001@example.com,+1-739-239-8778,Dallas,Japan,500.67,Electronics
+1002,Alex Martinez,user1002@example.com,+1-690-547-6638,New York,USA,634.11,Electronics
+1003,Chris Martinez,user1003@example.com,+1-400-564-1113,Dallas,France,724.97,Sports
+1004,Anna Brown,user1004@example.com,+1-711-805-9906,San Antonio,Brazil,473.42,Travel
+1005,Mike Brown,user1005@example.com,+1-780-949-8895,Houston,UK,444.92,Books
+1006,John Brown,user1006@example.com,+1-473-291-3988,Chicago,Mexico,646.16,Books
+1007,Jane Garcia,user1007@example.com,+1-663-366-9762,Los Angeles,USA,335.67,Food
+1008,Chris Johnson,user1008@example.com,+1-882-266-9741,Philadelphia,Germany,969.23,Health
+1009,Mike Smith,user1009@example.com,+1-658-262-9233,San Antonio,France,561.34,Travel
+1010,Sarah Brown,user1010@example.com,+1-931-933-8523,San Diego,Canada,404.43,Clothing
+1011,David Rodriguez,user1011@example.com,+1-668-879-1773,Dallas,Japan,25.16,Books
+1012,Alex Johnson,user1012@example.com,+1-369-178-7941,Los Angeles,Australia,886.02,Travel
+1013,Sarah Johnson,user1013@example.com,+1-765-872-8591,San Antonio,Canada,234.86,Books
+1014,Alex Smith,user1014@example.com,+1-938-713-2984,Chicago,Mexico,357.53,Electronics
+1015,Chris Brown,user1015@example.com,+1-871-251-1201,New York,France,966.65,Health
+1016,Anna Davis,user1016@example.com,+1-784-138-4510,New York,Australia,917.55,Travel
+1017,Alex Williams,user1017@example.com,+1-371-922-1425,Dallas,Germany,171.68,Books
+1018,Emma Smith,user1018@example.com,+1-925-312-1003,San Antonio,Mexico,201.16,Electronics
+1019,Alex Smith,user1019@example.com,+1-278-616-5288,Dallas,Canada,570.97,Health
+1020,Emma Johnson,user1020@example.com,+1-207-767-6396,San Jose,Canada,822.34,Health
+1021,Chris Garcia,user1021@example.com,+1-864-795-4579,Houston,India,998.9,Sports
+1022,Jane Brown,user1022@example.com,+1-742-214-9052,Houston,India,432.47,Health
+1023,Mike Rodriguez,user1023@example.com,+1-464-117-4050,San Diego,Canada,500.17,Electronics
+1024,Lisa Johnson,user1024@example.com,+1-762-352-5295,Philadelphia,USA,515.85,Food
+1025,Jane Davis,user1025@example.com,+1-207-993-7177,Philadelphia,Japan,689.13,Electronics
+1026,Sarah Garcia,user1026@example.com,+1-826-264-4599,Phoenix,Japan,840.43,Clothing
+1027,Anna Davis,user1027@example.com,+1-169-247-9658,Dallas,Canada,529.52,Books
+1028,Jane Williams,user1028@example.com,+1-676-622-6765,San Antonio,France,376.31,Health
+1029,David Martinez,user1029@example.com,+1-797-724-3968,New York,UK,572.5,Travel
+1030,Chris Martinez,user1030@example.com,+1-267-404-3770,Houston,Germany,10.97,Books
+1031,Anna Martinez,user1031@example.com,+1-274-377-1718,San Diego,USA,459.3,Health
+1032,Lisa Miller,user1032@example.com,+1-406-143-5252,Phoenix,Australia,247.78,Food
+1033,Lisa Rodriguez,user1033@example.com,+1-273-828-4614,San Diego,Brazil,126.01,Food
+1034,Jane Smith,user1034@example.com,+1-738-793-2459,San Antonio,Japan,449.34,Sports
+1035,Chris Smith,user1035@example.com,+1-655-972-2473,Philadelphia,USA,382.1,Electronics
+1036,Emma Brown,user1036@example.com,+1-455-739-6221,Philadelphia,Canada,245.36,Health
+1037,Sarah Davis,user1037@example.com,+1-778-582-7563,New York,Japan,674.4,Books
+1038,Alex Rodriguez,user1038@example.com,+1-308-360-6896,Phoenix,Canada,569.89,Sports
+1039,Sarah Johnson,user1039@example.com,+1-248-874-8402,Los Angeles,UK,837.4,Food
+1040,Alex Davis,user1040@example.com,+1-460-336-9110,San Jose,Canada,143.35,Food
+1041,Emma Garcia,user1041@example.com,+1-183-973-4510,San Antonio,India,18.85,Sports
+1042,Alex Rodriguez,user1042@example.com,+1-550-786-3040,New York,India,967.75,Books
+1043,Emma Miller,user1043@example.com,+1-172-765-2975,San Diego,Japan,436.06,Clothing
+1044,Sarah Jones,user1044@example.com,+1-462-220-6848,Houston,India,895.22,Travel
+1045,Sarah Martinez,user1045@example.com,+1-535-680-8499,San Diego,Mexico,250.11,Food
+1046,Lisa Garcia,user1046@example.com,+1-993-633-1465,Phoenix,Japan,934.49,Electronics
+1047,Mike Williams,user1047@example.com,+1-376-383-1775,Houston,UK,76.26,Travel
+1048,Sarah Rodriguez,user1048@example.com,+1-303-177-8216,Philadelphia,Germany,637.68,Travel
+1049,David Williams,user1049@example.com,+1-484-365-9724,San Antonio,Canada,464.21,Health
+1050,David Brown,user1050@example.com,+1-753-470-2962,San Diego,Japan,926.9,Health
+1051,David Miller,user1051@example.com,+1-773-628-2590,San Diego,Japan,595.58,Books
+1052,Emma Miller,user1052@example.com,+1-537-769-3044,Chicago,Brazil,712.78,Travel
+1053,Anna Martinez,user1053@example.com,+1-560-521-6530,San Jose,UK,998.18,Travel
+1054,Anna Martinez,user1054@example.com,+1-655-326-2759,San Jose,UK,420.49,Books
+1055,Jane Brown,user1055@example.com,+1-826-551-3507,Chicago,UK,999.93,Books
+1056,Emma Johnson,user1056@example.com,+1-925-502-5979,Phoenix,UK,980.75,Travel
+1057,Emma Smith,user1057@example.com,+1-601-417-5990,Houston,Canada,646.1,Clothing
+1058,Alex Brown,user1058@example.com,+1-797-404-6579,Chicago,UK,48.82,Electronics
+1059,David Jones,user1059@example.com,+1-901-668-1825,Los Angeles,Germany,297.22,Electronics
+1060,Emma Jones,user1060@example.com,+1-925-123-4330,Dallas,India,466.2,Clothing
+1061,David Smith,user1061@example.com,+1-826-917-8070,Los Angeles,USA,964.89,Clothing
+1062,Chris Brown,user1062@example.com,+1-210-976-2298,Dallas,Mexico,348.93,Sports
+1063,Emma Rodriguez,user1063@example.com,+1-237-605-7330,San Jose,France,329.88,Clothing
+1064,Sarah Davis,user1064@example.com,+1-424-216-5694,Philadelphia,Mexico,18.8,Health
+1065,Alex Rodriguez,user1065@example.com,+1-172-619-5038,San Diego,Mexico,507.49,Sports
+1066,Jane Jones,user1066@example.com,+1-218-528-2282,Houston,Canada,191.03,Food
+1067,David Martinez,user1067@example.com,+1-188-485-5675,Los Angeles,Mexico,639.86,Food
+1068,John Smith,user1068@example.com,+1-797-801-5177,San Jose,Germany,724.14,Sports
+1069,Anna Williams,user1069@example.com,+1-818-859-4613,San Jose,Mexico,659.49,Electronics
+1070,Sarah Rodriguez,user1070@example.com,+1-147-605-1046,Houston,Japan,654.56,Clothing
+1071,Sarah Miller,user1071@example.com,+1-420-101-9120,Houston,India,133.22,Health
+1072,John Martinez,user1072@example.com,+1-483-100-2915,Los Angeles,Canada,715.94,Sports
+1073,Mike Brown,user1073@example.com,+1-331-100-9341,Philadelphia,Germany,742.79,Sports
+1074,Sarah Brown,user1074@example.com,+1-244-645-1848,New York,Brazil,204.47,Food
+1075,Anna Martinez,user1075@example.com,+1-342-684-4200,San Jose,France,86.84,Health
+1076,Sarah Brown,user1076@example.com,+1-993-509-2599,Chicago,Germany,478.44,Books
+1077,Jane Jones,user1077@example.com,+1-551-546-9060,Los Angeles,USA,744.95,Food
+1078,Jane Jones,user1078@example.com,+1-151-852-4159,Dallas,France,839.54,Food
+1079,John Brown,user1079@example.com,+1-786-801-1059,New York,France,386.7,Health
+1080,Anna Rodriguez,user1080@example.com,+1-496-398-4903,Chicago,India,19.1,Books
+1081,Mike Smith,user1081@example.com,+1-385-147-6065,Houston,Mexico,128.3,Health
+1082,Lisa Johnson,user1082@example.com,+1-822-213-4683,Phoenix,India,362.72,Health
+1083,Chris Martinez,user1083@example.com,+1-925-792-8053,Chicago,Japan,849.06,Sports
+1084,Alex Brown,user1084@example.com,+1-880-519-7956,San Antonio,USA,167.48,Travel
+1085,Lisa Miller,user1085@example.com,+1-665-811-2658,San Diego,USA,966.26,Sports
+1086,Chris Davis,user1086@example.com,+1-513-698-6808,Chicago,UK,956.54,Food
+1087,Lisa Rodriguez,user1087@example.com,+1-662-142-8624,Houston,Japan,730.45,Sports
+1088,Chris Martinez,user1088@example.com,+1-776-141-7995,San Diego,Japan,856.78,Sports
+1089,Chris Martinez,user1089@example.com,+1-518-843-9928,Chicago,Australia,497.49,Books
+1090,John Garcia,user1090@example.com,+1-539-323-8314,San Diego,UK,979.84,Clothing
+1091,Sarah Davis,user1091@example.com,+1-434-578-4431,Phoenix,Australia,589.82,Travel
+1092,Chris Jones,user1092@example.com,+1-569-221-8788,San Antonio,France,194.11,Food
+1093,Emma Miller,user1093@example.com,+1-288-109-6423,Dallas,Mexico,697.38,Food
+1094,David Rodriguez,user1094@example.com,+1-603-687-2092,San Antonio,Brazil,870.06,Sports
+1095,Alex Jones,user1095@example.com,+1-223-723-8329,Chicago,Japan,577.52,Sports
+1096,Alex Brown,user1096@example.com,+1-756-469-2740,San Antonio,USA,597.91,Food
+1097,David Smith,user1097@example.com,+1-437-264-3090,Phoenix,France,880.73,Sports
+1098,Emma Williams,user1098@example.com,+1-761-518-5436,New York,Canada,891.34,Health
+1099,Anna Johnson,user1099@example.com,+1-210-210-8681,San Jose,Japan,79.55,Health
+1100,Sarah Johnson,user1100@example.com,+1-288-174-3777,San Diego,UK,560.21,Food
+1101,Emma Garcia,user1101@example.com,+1-154-312-4695,Houston,Mexico,414.73,Books
+1102,Sarah Smith,user1102@example.com,+1-887-177-3826,Phoenix,Australia,420.28,Travel
+1103,Chris Rodriguez,user1103@example.com,+1-511-774-1912,San Antonio,India,95.07,Health
+1104,Alex Miller,user1104@example.com,+1-970-121-1654,San Diego,USA,644.73,Clothing
+1105,Jane Rodriguez,user1105@example.com,+1-980-399-8019,San Antonio,India,443.59,Clothing
+1106,Alex Martinez,user1106@example.com,+1-171-838-5601,Chicago,India,407.1,Books
+1107,Sarah Miller,user1107@example.com,+1-929-225-4819,Los Angeles,France,693.69,Sports
+1108,Jane Smith,user1108@example.com,+1-105-656-7086,Dallas,India,847.9,Books
+1109,Anna Rodriguez,user1109@example.com,+1-686-961-8435,Chicago,France,264.83,Sports
+1110,Lisa Miller,user1110@example.com,+1-812-654-1539,Phoenix,France,846.21,Clothing
+1111,John Brown,user1111@example.com,+1-352-721-9036,Philadelphia,Japan,96.3,Food
+1112,Emma Jones,user1112@example.com,+1-195-766-7510,Philadelphia,Australia,613.46,Clothing
+1113,David Garcia,user1113@example.com,+1-866-865-5022,New York,India,365.31,Health
+1114,Jane Garcia,user1114@example.com,+1-901-247-8222,San Antonio,Germany,567.76,Travel
+1115,John Brown,user1115@example.com,+1-423-529-6258,San Jose,USA,387.68,Clothing
+1116,Mike Jones,user1116@example.com,+1-540-774-3366,Dallas,Mexico,311.43,Electronics
+1117,Emma Smith,user1117@example.com,+1-557-607-2512,Los Angeles,India,405.39,Books
+1118,Jane Jones,user1118@example.com,+1-625-230-1709,New York,France,267.17,Sports
+1119,David Brown,user1119@example.com,+1-168-663-7581,New York,Mexico,429.67,Electronics
+1120,Emma Martinez,user1120@example.com,+1-300-715-3041,Chicago,India,893.49,Books
+1121,Chris Williams,user1121@example.com,+1-913-669-7652,Los Angeles,Brazil,279.67,Books
+1122,Emma Williams,user1122@example.com,+1-406-930-2282,New York,Mexico,620.32,Clothing
+1123,Emma Johnson,user1123@example.com,+1-431-673-9973,San Antonio,France,868.65,Electronics
+1124,Chris Garcia,user1124@example.com,+1-228-270-6411,San Antonio,Brazil,552.05,Electronics
+1125,Jane Miller,user1125@example.com,+1-852-862-5282,Houston,Mexico,19.51,Books
+1126,Mike Martinez,user1126@example.com,+1-780-958-8609,Phoenix,USA,234.82,Health
+1127,Alex Jones,user1127@example.com,+1-792-464-8394,San Antonio,India,21.69,Books
+1128,Chris Garcia,user1128@example.com,+1-766-714-9738,San Diego,Japan,287.05,Travel
+1129,Alex Johnson,user1129@example.com,+1-147-464-9950,Chicago,Brazil,863.58,Sports
+1130,Sarah Smith,user1130@example.com,+1-335-951-6202,Los Angeles,Brazil,418.67,Sports
+1131,John Williams,user1131@example.com,+1-952-239-8566,New York,India,210.84,Electronics
+1132,Anna Williams,user1132@example.com,+1-247-912-1619,Dallas,Germany,404.09,Clothing
+1133,Anna Rodriguez,user1133@example.com,+1-428-342-1634,Dallas,Australia,576.17,Electronics
+1134,Sarah Rodriguez,user1134@example.com,+1-876-233-3675,Houston,India,753.88,Books
+1135,Jane Brown,user1135@example.com,+1-111-473-1516,San Antonio,Mexico,958.88,Clothing
+1136,David Smith,user1136@example.com,+1-226-312-7880,San Diego,Canada,838.55,Food
+1137,Alex Williams,user1137@example.com,+1-719-602-1936,San Diego,Canada,565.15,Sports
+1138,Lisa Martinez,user1138@example.com,+1-262-650-4915,San Jose,Germany,684.4,Electronics
+1139,Mike Davis,user1139@example.com,+1-678-991-5318,Phoenix,Japan,227.63,Clothing
+1140,Mike Jones,user1140@example.com,+1-875-146-8276,Philadelphia,Brazil,80.87,Travel
+1141,Lisa Davis,user1141@example.com,+1-694-440-9951,Philadelphia,Australia,32.52,Sports
+1142,Mike Williams,user1142@example.com,+1-981-199-3082,Chicago,Mexico,678.87,Books
+1143,Anna Rodriguez,user1143@example.com,+1-421-425-7040,San Antonio,Australia,741.04,Health
+1144,Jane Smith,user1144@example.com,+1-374-365-8181,Philadelphia,India,262.65,Electronics
+1145,Lisa Rodriguez,user1145@example.com,+1-294-718-3627,Phoenix,Australia,807.04,Health
+1146,Chris Brown,user1146@example.com,+1-550-740-7967,San Antonio,UK,395.38,Electronics
+1147,Chris Garcia,user1147@example.com,+1-344-521-6927,Phoenix,USA,637.16,Sports
+1148,Alex Garcia,user1148@example.com,+1-746-423-1261,San Diego,Brazil,397.13,Clothing
+1149,Mike Miller,user1149@example.com,+1-813-226-4298,Dallas,Germany,139.88,Health
+1150,John Miller,user1150@example.com,+1-628-321-1535,Phoenix,USA,378.48,Electronics
+1151,Emma Rodriguez,user1151@example.com,+1-311-263-3387,Philadelphia,USA,167.99,Food
+1152,Lisa Miller,user1152@example.com,+1-316-104-5844,New York,Australia,527.3,Health
+1153,Lisa Brown,user1153@example.com,+1-733-287-6320,New York,Japan,80.33,Sports
+1154,Emma Garcia,user1154@example.com,+1-329-342-3342,New York,Japan,751.2,Food
+1155,Lisa Davis,user1155@example.com,+1-566-184-9352,Phoenix,USA,644.15,Sports
+1156,Anna Williams,user1156@example.com,+1-775-524-7788,Dallas,Mexico,495.37,Health
+1157,Lisa Martinez,user1157@example.com,+1-228-611-2118,Houston,Canada,812.4,Food
+1158,Sarah Davis,user1158@example.com,+1-393-976-8669,San Jose,France,42.79,Electronics
+1159,Chris Williams,user1159@example.com,+1-495-282-4158,New York,Mexico,683.47,Health
+1160,Emma Williams,user1160@example.com,+1-302-136-4315,Phoenix,Germany,517.29,Clothing
+1161,Anna Rodriguez,user1161@example.com,+1-871-361-9484,San Jose,UK,283.31,Health
+1162,Jane Davis,user1162@example.com,+1-680-783-6193,Phoenix,France,425.75,Health
+1163,Chris Johnson,user1163@example.com,+1-498-964-5928,Phoenix,Brazil,296.25,Health
+1164,Anna Smith,user1164@example.com,+1-557-280-6825,Philadelphia,Canada,527.77,Food
+1165,Alex Martinez,user1165@example.com,+1-242-895-2653,Chicago,Japan,77.09,Books
+1166,John Jones,user1166@example.com,+1-110-414-5839,Dallas,Australia,849.92,Travel
+1167,Emma Brown,user1167@example.com,+1-891-809-2405,San Jose,Japan,816.09,Books
+1168,David Williams,user1168@example.com,+1-461-725-3355,Los Angeles,Mexico,181.93,Travel
+1169,Mike Jones,user1169@example.com,+1-535-958-5907,San Antonio,France,194.66,Books
+1170,Alex Williams,user1170@example.com,+1-139-795-8824,New York,USA,96.11,Sports
+1171,Jane Martinez,user1171@example.com,+1-205-173-9647,Dallas,Germany,881.0,Books
+1172,Jane Johnson,user1172@example.com,+1-103-679-5511,Chicago,Australia,664.26,Electronics
+1173,Anna Brown,user1173@example.com,+1-604-742-9261,Dallas,UK,452.37,Sports
+1174,Sarah Martinez,user1174@example.com,+1-345-853-7298,Houston,France,938.05,Books
+1175,Mike Davis,user1175@example.com,+1-829-793-6902,Dallas,France,102.82,Clothing
+1176,Emma Smith,user1176@example.com,+1-167-973-4094,Houston,India,333.87,Clothing
+1177,John Brown,user1177@example.com,+1-670-942-8475,Philadelphia,India,732.86,Books
+1178,Mike Brown,user1178@example.com,+1-562-551-2359,New York,France,498.86,Food
+1179,Lisa Martinez,user1179@example.com,+1-186-680-9848,Philadelphia,Brazil,472.18,Health
+1180,Lisa Johnson,user1180@example.com,+1-242-126-7626,San Diego,Germany,274.32,Sports
+1181,Lisa Garcia,user1181@example.com,+1-858-205-7832,Houston,UK,232.47,Sports
+1182,David Smith,user1182@example.com,+1-314-313-4522,Chicago,Japan,485.84,Clothing
+1183,Mike Rodriguez,user1183@example.com,+1-107-989-7117,San Jose,UK,765.1,Electronics
+1184,Chris Smith,user1184@example.com,+1-277-488-6086,San Jose,Australia,494.5,Travel
+1185,John Martinez,user1185@example.com,+1-280-331-6601,Los Angeles,Japan,306.53,Food
+1186,Jane Jones,user1186@example.com,+1-736-698-3870,San Diego,India,499.21,Books
+1187,Mike Martinez,user1187@example.com,+1-485-609-1627,Philadelphia,Brazil,120.1,Books
+1188,Sarah Brown,user1188@example.com,+1-781-998-3549,Chicago,Brazil,389.79,Clothing
+1189,Anna Miller,user1189@example.com,+1-176-290-2730,Chicago,India,180.04,Travel
+1190,John Smith,user1190@example.com,+1-610-311-4137,Houston,USA,113.59,Travel
+1191,John Jones,user1191@example.com,+1-576-908-7417,San Antonio,UK,60.01,Travel
+1192,Anna Johnson,user1192@example.com,+1-808-637-4939,Chicago,Australia,44.03,Books
+1193,Jane Martinez,user1193@example.com,+1-982-722-9444,Chicago,UK,381.69,Books
+1194,Emma Rodriguez,user1194@example.com,+1-990-374-8883,Phoenix,Canada,112.2,Health
+1195,Chris Rodriguez,user1195@example.com,+1-581-909-8182,San Diego,Australia,547.89,Food
+1196,Jane Miller,user1196@example.com,+1-779-457-1776,Los Angeles,Australia,796.6,Travel
+1197,Mike Davis,user1197@example.com,+1-277-146-8457,San Jose,Brazil,679.79,Sports
+1198,Jane Brown,user1198@example.com,+1-590-366-5008,Dallas,France,293.56,Books
+1199,Jane Rodriguez,user1199@example.com,+1-847-284-6566,Dallas,Canada,400.75,Health
+1200,Sarah Brown,user1200@example.com,+1-351-892-5163,San Jose,France,999.44,Clothing

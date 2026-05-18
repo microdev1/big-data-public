@@ -1,0 +1,18 @@
+[project]
+name = "ibd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "functions-framework>=3.8.3",
+    "google-cloud-pubsub>=2.31.0",
+    "google-cloud-storage>=3.1.1",
+    "kafka-python>=2.2.15",
+    "numpy>=2.3.1",
+    "pandas>=2.3.1",
+    "pyspark>=4.0.0",
+]
+
+[dependency-groups]
+dev = ["ipykernel>=6.29.5"]
